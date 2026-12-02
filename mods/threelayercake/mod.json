@@ -1,0 +1,91 @@
+{
+  "name": "3 Layer Cake",
+  "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
+  "author": "Claude",
+  "version": "1.11.2",
+  "modType": "Templates",
+  "depends": [
+    "hota.mapDecorations"
+  ],
+  "compatibility": {
+    "min": "1.8.0",
+    "max": "1.8.99"
+  },
+  "changelog": {
+    "1.0.0": [
+      "Initial release: 84 zones over three 324x324 layers, six surface-underground gates, five underground-deep portals, and 15 same-layer two-way gates."
+    ],
+    "1.1.0": [
+      "Fix: every layer now has exactly 40 zones, so the generator keeps all computer-layer zones on layer 3. Previously 12 of them spilled onto layers 1 and 2.",
+      "Surface wedges grow to 13 zones each, plus a central hub; the underground becomes two rings plus 8 castle zones."
+    ],
+    "1.2.0": [
+      "Zones are now classed: starts, keeps (neutral castles, one or two per zone), treasure zones, depths and passes (junctions).",
+      "Guard ladder: starts to first zones lowest, then treasure, keep approaches, borders, same-layer gates, and layer transitions hardest. Layer 2 runs higher than layers 1 and 3.",
+      "Start towns are pinned: players 1-3 Factory, Tower, Bulwark; players 4-8 Necropolis, Stronghold, Castle, Inferno, Fortress. The second town in each start zone stays random.",
+      "Surface hub opens to the three wedges with wide links; start zones repel each other."
+    ],
+    "1.3.0": [
+      "Removed all junction zones; the former passes are ordinary guarded treasure zones (still 40 zones per layer)",
+      "Human starts no longer pinned: Random in the lobby now draws from all 11 non-Dungeon factions, including HotA Cove, Factory and Bulwark",
+      "Second start town now follows the start zone's own terrain, so no more Inferno on snow",
+      "CPU starts remain pinned (Necropolis, Stronghold, Castle, Inferno, Fortress)"
+    ],
+    "1.4.0": [
+      "Second start town moved into a small unguarded satellite zone with a random neutral town",
+      "Start zones shrunk and made denser",
+      "Added 4v4, 2v6 and 1v7 templates",
+      "Descriptions rewritten as a short plot"
+    ],
+    "1.5.0": [
+      "Computer starts pinned by slot to match the faction color guide",
+      "Template names and descriptions unified"
+    ],
+    "1.5.1": [
+      "Fixed missing roads: every zone now has at least two road nodes",
+      "Gates and the central hub now carry roads",
+      "Underground keeps are linked in pairs; surface dead-end zones loop back"
+    ],
+    "1.5.2": [
+      "Same-layer two-way gates have no road; layer-crossing links keep theirs"
+    ],
+    "1.6.0": [
+      "Start-to-satellite and hub links are unguarded ordinary doors, which avoids the doubled roads of wide links"
+    ],
+    "1.7.0": [
+      "Surface and deepest layers rebuilt as concentric rings with spokes for many alternate routes",
+      "Roads thinned: fixed roads on starts, keeps and layer crossings; many treasure links random"
+    ],
+    "1.8.0": [
+      "Treasure scaled outward by ring and richer in the middle layer, following the LSZLG 95 progression",
+      "Satellite zones use the start-zone treasure"
+    ],
+    "1.9.0": [
+      "Gates down from the surface land on one side of the middle layer and portals up leave from the other, so crossing between teams takes the longest route",
+      "Layer-2 two-way gates stay on one side"
+    ],
+    "1.10.0": [
+      "Diplomacy: start and satellite zones keep free joining; every other zone is gold-only with fewer troops joining per purchase, shrinking toward the centre of each layer and lowest in the middle layer"
+    ],
+    "1.11.0": [
+      "Start zones enlarged from 17 to 24 with slightly lower start treasure density, so they have more room to walk but stay densely guarded; satellite zones unchanged"
+    ],
+    "1.11.1": [
+      "Satellite zones now ban the same objects as the start zones, including dragon utopias"
+    ],
+    "1.11.2": [
+      "Start and satellite zones now share one treasure setting with no high-value tier, so few artifacts and nothing very strong"
+    ]
+  },
+  "templates": [
+    "config/rmg/3-layer-cake-1v7.json",
+    "config/rmg/3-layer-cake-2v6.json",
+    "config/rmg/3-layer-cake.json",
+    "config/rmg/3-layer-cake-4v4.json"
+  ],
+  "softDepends": [
+    "hota.factory",
+    "hota.bulwark"
+  ],
+  "contact": "https://github.com/ANTdentarg/VCMI-Mods"
+}
