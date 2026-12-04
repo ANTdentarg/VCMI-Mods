@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.11.2",
+    "version": "1.12.0",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -76,6 +76,9 @@
       ],
       "1.11.2": [
         "Start and satellite zones now share one treasure setting with no high-value tier, so few artifacts and nothing very strong"
+      ],
+      "1.12.0": [
+        "Start areas (start and satellite zones) raise their lower treasure tier from 2-3k to 3-4k and its density from 12 to 18: more level 2 and 3 guards instead of level 1, at about the same spacing, with artifacts unchanged"
       ]
     },
     "softDepends": [
@@ -84,6 +87,6 @@
     ],
     "contact": "https://github.com/ANTdentarg/VCMI-Mods",
     "download": "https://raw.githubusercontent.com/ANTdentarg/VCMI-Mods/main/downloads/threelayercake.zip",
-    "size": 17
+    "size": 18
   }
 }

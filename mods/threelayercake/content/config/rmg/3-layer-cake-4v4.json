@@ -28,9 +28,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -122,9 +122,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -1201,9 +1201,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -1251,9 +1251,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -1301,9 +1301,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -1351,9 +1351,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -2373,9 +2373,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -2423,9 +2423,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -2473,9 +2473,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
@@ -2523,9 +2523,9 @@
 						"density" : 6
 					},
 					{
-						"min" : 2000,
-						"max" : 3000,
-						"density" : 12
+						"min" : 3000,
+						"max" : 4000,
+						"density" : 18
 					}
 				],
 				"customObjects" : {
