@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.13.1",
+    "version": "1.13.2",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -106,6 +106,6 @@
     ],
     "contact": "https://github.com/ANTdentarg/VCMI-Mods",
     "download": "https://raw.githubusercontent.com/ANTdentarg/VCMI-Mods/main/downloads/threelayercake.zip",
-    "size": 22
+    "size": 24
   }
 }
