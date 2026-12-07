@@ -1,0 +1,17 @@
+{
+	"name" : "Cathedral: Interference",
+	"description" : "Cathedral heroes and hero classes use Interference in place of Resistance, as HotA does for its own and the original towns.",
+	"modType" : "Compatibility",
+	"author" : "Claude",
+	"version" : "1.0.0",
+	"depends" : [
+		"cathedral-town",
+		"hota.interference"
+	],
+	"heroClasses" : [
+		"config/heroClasses.json"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

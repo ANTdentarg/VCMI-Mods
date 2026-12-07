@@ -1,0 +1,52 @@
+{
+	"cathedral-town:erika" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases Speed of any Templars and Dark Templars by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
+			}
+		}
+	},
+	"cathedral-town:kasumi" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases Speed of any Slayers and Executioners by 1 and their Attack and defense skills by 20% for every 2 levels (rounded up)."
+			}
+		}
+	},
+	"cathedral-town:nariko" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases Speed of any Gourmands and Gluttons by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
+			}
+		}
+	},
+	"cathedral-town:patricia" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases Speed of any Witch Hunters and Evil Hunters by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up)."
+			}
+		}
+	},
+	"cathedral-town:tarinus" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases Speed of any Sextons and Cantors by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
+			}
+		}
+	}
+}

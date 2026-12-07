@@ -1,0 +1,32 @@
+{
+	"courtyard:05raphus" : {
+		"specialty" : {
+			"stepSize" : 10
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Marble and Granite Cupids by 1 and their Attack and Defense skills by 10% for every 2 levels (rounded up). Casts Expert Reconstruction."
+			}
+		}
+	},
+	"courtyard:08audred" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Homunculi or Gilded Homunculi by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up)."
+			}
+		}
+	},
+	"courtyard:02kanim" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Arquebusiers or Musketeers by 1, their shots by 5, and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
+			}
+		}
+	}
+}

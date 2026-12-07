@@ -1,0 +1,52 @@
+{
+	"new-pavilion:0_amesh" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of any Sphinxes or Sphinx Oracles by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
+			}
+		}
+	},
+	"new-pavilion:0_azarias" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of any Wadjets or Venomous Wadjets by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up)."
+			}
+		}
+	},
+	"new-pavilion:0_cassandra" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of any Ammuts or Devouring Ammuts by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
+			}
+		}
+	},
+	"new-pavilion:0_marzum" : {
+		"specialty" : {
+			"stepSize" : 10
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of any Whippers or Overseers by 1 and their Attack and Defense skills by 10% for every level (rounded up)."
+			}
+		}
+	},
+	"new-pavilion:1_menet" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of any Priestesses or High Priestesses by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
+			}
+		}
+	}
+}

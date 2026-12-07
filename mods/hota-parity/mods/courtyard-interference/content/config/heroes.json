@@ -1,0 +1,14 @@
+{
+	"courtyard:12hanester" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "intelligence"
+			}
+		]
+	}
+}

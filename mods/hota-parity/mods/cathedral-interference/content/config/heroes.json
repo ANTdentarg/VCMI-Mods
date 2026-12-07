@@ -1,0 +1,38 @@
+{
+	"cathedral-town:ranin" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			},
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			}
+		],
+		"specialty#override" : {
+			"secondary" : "interference",
+			"bonuses" : {
+				"selfCounter" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "spellpower",
+					"val" : -5,
+					"targetSourceType" : "SECONDARY_SKILL",
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"updater" : "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"images" : {
+			"specialtyLarge" : "hota/rampart/heroes/giselle/icons/specialtyLarge.png",
+			"specialtySmall" : "hota/rampart/heroes/giselle/icons/specialtySmall.png"
+		},
+		"texts" : {
+			"specialty#override" : {
+				"name" : "Interference",
+				"tooltip" : "Secondary Skill Bonus: Interference",
+				"description" : "Receives a 5% per level bonus to Interference skill percentage."
+			}
+		}
+	}
+}

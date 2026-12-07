@@ -1,0 +1,14 @@
+{
+	"name" : "Forge: HotA creature specialties",
+	"description" : "Forge creature specialists use HotA scaling.",
+	"modType" : "Compatibility",
+	"author" : "Claude",
+	"version" : "1.0.0",
+	"depends" : [
+		"forge",
+		"hota.gamebalance.heroes"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

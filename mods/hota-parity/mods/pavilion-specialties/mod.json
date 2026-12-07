@@ -1,0 +1,14 @@
+{
+	"name" : "Pavilion: HotA creature specialties",
+	"description" : "Pavilion creature specialists use HotA scaling.",
+	"modType" : "Compatibility",
+	"author" : "Claude",
+	"version" : "1.0.0",
+	"depends" : [
+		"new-pavilion",
+		"hota.gamebalance.heroes"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

@@ -1,0 +1,12 @@
+{
+	"cathedral-town:cthbishop" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 1
+		}
+	},
+	"cathedral-town:redtemplar" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 4
+		}
+	}
+}

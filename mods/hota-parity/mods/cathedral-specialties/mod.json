@@ -1,0 +1,14 @@
+{
+	"name" : "Cathedral: HotA creature specialties",
+	"description" : "Cathedral creature specialists use HotA scaling.",
+	"modType" : "Compatibility",
+	"author" : "Claude",
+	"version" : "1.0.0",
+	"depends" : [
+		"cathedral-town",
+		"hota.gamebalance.heroes"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	]
+}

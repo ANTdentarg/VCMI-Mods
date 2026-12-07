@@ -1,0 +1,12 @@
+{
+	"forge:cyborg" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 10
+		}
+	},
+	"forge:technic" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 9
+		}
+	}
+}

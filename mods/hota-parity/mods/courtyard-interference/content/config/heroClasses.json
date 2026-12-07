@@ -1,0 +1,12 @@
+{
+	"courtyard:aristocrat" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 5
+		}
+	},
+	"courtyard:philosopher" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 2
+		}
+	}
+}

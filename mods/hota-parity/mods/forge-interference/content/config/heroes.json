@@ -1,0 +1,154 @@
+{
+	"forge:02kaleh" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			}
+		]
+	},
+	"forge:04codgur" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			}
+		]
+	},
+	"forge:14flamius" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "scholar"
+			}
+		]
+	},
+	"forge:07jonathan" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			}
+		]
+	},
+	"forge:06tyrrel" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			}
+		]
+	},
+	"forge:08lilyam" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			}
+		]
+	},
+	"forge:01deckard" : {
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "interference"
+			}
+		],
+		"specialty#override" : {
+			"secondary" : "interference",
+			"bonuses" : {
+				"selfCounter" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "spellpower",
+					"val" : -5,
+					"targetSourceType" : "SECONDARY_SKILL",
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"updater" : "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"images" : {
+			"specialtyLarge" : "hota/rampart/heroes/giselle/icons/specialtyLarge.png",
+			"specialtySmall" : "hota/rampart/heroes/giselle/icons/specialtySmall.png"
+		},
+		"texts" : {
+			"specialty#override" : {
+				"name" : "Interference",
+				"tooltip" : "Secondary Skill Bonus: Interference",
+				"description" : "Receives a 5% per level bonus to Interference skill percentage."
+			}
+		}
+	},
+	"forge:11albino" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "sorcery"
+			}
+		]
+	},
+	"forge:03polestar" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
+		]
+	},
+	"forge:05zhora" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "logistics"
+			}
+		]
+	},
+	"forge:hergon" : {
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "interference"
+			},
+			{
+				"level" : "basic",
+				"skill" : "learning"
+			}
+		]
+	}
+}

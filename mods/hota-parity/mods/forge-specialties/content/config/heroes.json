@@ -1,0 +1,88 @@
+{
+	"forge:02kaleh" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Thugs or Mercenaries by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up)."
+			}
+		}
+	},
+	"forge:04codgur" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Sky Brawlers or Sky Knights by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
+			}
+		}
+	},
+	"forge:14flamius" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Arsonists and Pyromaniacs by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up)."
+			}
+		}
+	},
+	"forge:07jonathan" : {
+		"specialty" : {
+			"stepSize" : 10
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Shield Bearers or Pavise Bearers by 1 and their Attack and Defense skills by 10% for each level attained after 1st level."
+			}
+		}
+	},
+	"forge:06tyrrel" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Stingers or Bruisers by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
+			}
+		}
+	},
+	"forge:13mdtAgar" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Sky Brawlers or Sky Knights by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
+			}
+		}
+	},
+	"forge:03polestar" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Brain Suckers or Soul Suckers by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
+			}
+		}
+	},
+	"forge:10vee" : {
+		"specialty" : {
+			"stepSize" : 30,
+			"creatureLevel" : 5
+		}
+	},
+	"forge:hergon" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Bionic Troopers and Cyborgs by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up)."
+			}
+		}
+	}
+}

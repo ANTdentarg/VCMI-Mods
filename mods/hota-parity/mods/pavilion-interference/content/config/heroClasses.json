@@ -1,0 +1,12 @@
+{
+	"new-pavilion:vizier" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 7
+		}
+	},
+	"new-pavilion:embalmer" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 1
+		}
+	}
+}
