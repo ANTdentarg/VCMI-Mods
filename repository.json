@@ -98,6 +98,11 @@
       "1.13.1": [
         "Fix: Town Gates and junction Stables now actually spawn (1.13.0 put them where VCMI ignored them)",
         "Artifact caps per zone: relics max 1 in layer 1 and 3 outer zones and max 2 per layer-2 zone; majors max 2 per zone on layers 1 and 3 and 3 on layer 2. About 130 relics per map instead of 1,285, so far fewer duplicates"
+      ],
+      "1.13.2": [
+        "Every zone that allows dwellings (starts, satellites, start-linked ring 1, neutral castles) is guaranteed one dwelling of each creature level 1-7 of its own faction, with default guards; junctions stay dragon-only",
+        "Artifact caps doubled: relics max 2 in layer 1 and 3 outer zones and 4 per layer-2 zone; majors max 4 per zone on layers 1 and 3 and 6 on layer 2",
+        "Layer 2 treasure bands scaled to 75% (junctions unchanged), cutting the Pandora box flood while keeping layer 2 the richest"
       ]
     },
     "softDepends": [
