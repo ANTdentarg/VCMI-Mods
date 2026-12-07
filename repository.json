@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.13.0",
+    "version": "1.13.1",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -94,6 +94,10 @@
         "1v7 and 2v6: each computer start branches into one double-size ring-1 zone, and the freed zones form a new outer ring on layer 3",
         "Computer portals to layer 2 leave from layer 3's outermost ring in every split, matching the human gates",
         "Layer 3 same-layer portals follow layer 1's pattern; all start links are 12k"
+      ],
+      "1.13.1": [
+        "Fix: Town Gates and junction Stables now actually spawn (1.13.0 put them where VCMI ignored them)",
+        "Artifact caps per zone: relics max 1 in layer 1 and 3 outer zones and max 2 per layer-2 zone; majors max 2 per zone on layers 1 and 3 and 3 on layer 2. About 130 relics per map instead of 1,285, so far fewer duplicates"
       ]
     },
     "softDepends": [
@@ -102,6 +106,6 @@
     ],
     "contact": "https://github.com/ANTdentarg/VCMI-Mods",
     "download": "https://raw.githubusercontent.com/ANTdentarg/VCMI-Mods/main/downloads/threelayercake.zip",
-    "size": 20
+    "size": 22
   }
 }

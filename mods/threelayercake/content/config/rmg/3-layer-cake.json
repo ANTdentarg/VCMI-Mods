@@ -238,7 +238,17 @@
 					{
 						"likeZone" : 1
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"10" : {
 				"type" : "treasure",
@@ -274,7 +284,17 @@
 					{
 						"likeZone" : 1
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"11" : {
 				"type" : "treasure",
@@ -310,7 +330,17 @@
 					{
 						"likeZone" : 2
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"12" : {
 				"type" : "treasure",
@@ -346,7 +376,17 @@
 					{
 						"likeZone" : 2
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"13" : {
 				"type" : "treasure",
@@ -381,6 +421,14 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -418,7 +466,17 @@
 					{
 						"likeZone" : 3
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"15" : {
 				"type" : "treasure",
@@ -454,7 +512,17 @@
 					{
 						"likeZone" : 3
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"16" : {
 				"type" : "treasure",
@@ -489,6 +557,14 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -526,6 +602,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"18" : {
@@ -561,6 +653,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"19" : {
@@ -597,6 +705,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"20" : {
@@ -632,6 +756,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"21" : {
@@ -667,6 +807,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"22" : {
@@ -703,6 +859,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"23" : {
@@ -738,6 +910,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"24" : {
@@ -773,6 +961,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"25" : {
@@ -805,10 +1009,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"26" : {
@@ -841,10 +1059,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"27" : {
@@ -877,10 +1109,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"28" : {
@@ -913,10 +1159,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"29" : {
@@ -949,10 +1209,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"30" : {
@@ -988,6 +1262,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 50
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"31" : {
@@ -1020,10 +1310,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"32" : {
@@ -1056,10 +1360,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"33" : {
@@ -1092,10 +1410,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"34" : {
@@ -1128,10 +1460,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"35" : {
@@ -1164,10 +1510,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"36" : {
@@ -1200,10 +1560,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"37" : {
@@ -1236,10 +1610,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"38" : {
@@ -1272,10 +1660,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"39" : {
@@ -1308,10 +1710,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"40" : {
@@ -1344,10 +1760,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"41" : {
@@ -1380,10 +1810,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"42" : {
@@ -1416,10 +1860,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"43" : {
@@ -1624,7 +2082,17 @@
 					{
 						"likeZone" : 4
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"47" : {
 				"type" : "treasure",
@@ -1660,7 +2128,17 @@
 					{
 						"likeZone" : 4
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"48" : {
 				"type" : "treasure",
@@ -1696,7 +2174,17 @@
 					{
 						"likeZone" : 5
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"49" : {
 				"type" : "treasure",
@@ -1732,7 +2220,17 @@
 					{
 						"likeZone" : 5
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"50" : {
 				"type" : "treasure",
@@ -1768,7 +2266,17 @@
 					{
 						"likeZone" : 6
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"51" : {
 				"type" : "treasure",
@@ -1804,7 +2312,17 @@
 					{
 						"likeZone" : 6
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"52" : {
 				"type" : "treasure",
@@ -1840,7 +2358,17 @@
 					{
 						"likeZone" : 7
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"53" : {
 				"type" : "treasure",
@@ -1876,7 +2404,17 @@
 					{
 						"likeZone" : 7
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"54" : {
 				"type" : "treasure",
@@ -1912,7 +2450,17 @@
 					{
 						"likeZone" : 8
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"55" : {
 				"type" : "treasure",
@@ -1948,7 +2496,17 @@
 					{
 						"likeZone" : 8
 					}
-				]
+				],
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
+				}
 			},
 			"56" : {
 				"type" : "treasure",
@@ -1984,6 +2542,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"57" : {
@@ -2019,6 +2593,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"58" : {
@@ -2055,6 +2645,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"59" : {
@@ -2090,6 +2696,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"60" : {
@@ -2126,6 +2748,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"61" : {
@@ -2161,6 +2799,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"62" : {
@@ -2197,6 +2851,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"63" : {
@@ -2232,6 +2902,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"64" : {
@@ -2268,6 +2954,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"65" : {
@@ -2303,6 +3005,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 60
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"66" : {
@@ -2338,6 +3056,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 50
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"67" : {
@@ -2370,10 +3104,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"68" : {
@@ -2409,6 +3157,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 50
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"69" : {
@@ -2441,10 +3205,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"70" : {
@@ -2480,6 +3258,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 50
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"71" : {
@@ -2512,10 +3306,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"72" : {
@@ -2551,6 +3359,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 50
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"73" : {
@@ -2583,10 +3407,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"74" : {
@@ -2622,6 +3460,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 50
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					]
 				}
 			},
 			"75" : {
@@ -2654,10 +3508,24 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
-					]
-				},
-				"requiredObjects" : {
-					"hota.mapobjects:townGate" : 1
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 1
+							}
+						}
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"76" : {
@@ -2976,6 +3844,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3015,6 +3897,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3054,6 +3950,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3093,6 +4003,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3132,6 +4056,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3171,6 +4109,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3210,6 +4162,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3246,6 +4212,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3285,6 +4265,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3321,6 +4315,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3360,6 +4368,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3396,6 +4418,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3435,6 +4471,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3474,6 +4524,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3510,6 +4574,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3549,6 +4627,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3585,6 +4677,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3624,6 +4730,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3660,6 +4780,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3699,6 +4833,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3735,6 +4883,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3774,8 +4936,24 @@
 				"allowedTowns" : [
 					"neutral"
 				],
-				"requiredObjects" : {
-					"stables" : 1
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					],
+					"requiredObjects" : {
+						"stables" : 1
+					}
 				}
 			},
 			"103" : {
@@ -3814,8 +4992,24 @@
 				"allowedTowns" : [
 					"neutral"
 				],
-				"requiredObjects" : {
-					"stables" : 1
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					],
+					"requiredObjects" : {
+						"stables" : 1
+					}
 				}
 			},
 			"104" : {
@@ -3851,6 +5045,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3890,8 +5098,24 @@
 				"allowedTowns" : [
 					"neutral"
 				],
-				"requiredObjects" : {
-					"stables" : 1
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					],
+					"requiredObjects" : {
+						"stables" : 1
+					}
 				}
 			},
 			"106" : {
@@ -3927,6 +5151,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -3963,6 +5201,20 @@
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
+					],
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
 					]
 				}
 			},
@@ -4002,8 +5254,24 @@
 				"allowedTowns" : [
 					"neutral"
 				],
-				"requiredObjects" : {
-					"stables" : 1
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					],
+					"requiredObjects" : {
+						"stables" : 1
+					}
 				}
 			},
 			"109" : {
@@ -4042,6 +5310,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"110" : {
@@ -4080,6 +5364,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"111" : {
@@ -4119,6 +5419,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"112" : {
@@ -4157,6 +5473,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"113" : {
@@ -4195,6 +5527,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"114" : {
@@ -4233,6 +5581,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"115" : {
@@ -4272,6 +5636,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"116" : {
@@ -4310,6 +5690,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"117" : {
@@ -4348,6 +5744,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"118" : {
@@ -4387,6 +5799,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"119" : {
@@ -4425,6 +5853,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			},
 			"120" : {
@@ -4464,6 +5908,22 @@
 					"character" : "hostile",
 					"joinOnlyForMoney" : true,
 					"joiningPercentage" : 20
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 2
+							}
+						}
+					]
 				}
 			}
 		},
