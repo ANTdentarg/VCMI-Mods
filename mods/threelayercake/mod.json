@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -78,6 +78,21 @@
     ],
     "1.12.0": [
       "Start areas (start and satellite zones) raise their lower treasure tier from 2-3k to 3-4k and its density from 12 to 18: more level 2 and 3 guards instead of level 1, at about the same spacing, with artifacts unchanged"
+    ],
+    "1.13.0": [
+      "Start and satellite zones now use Strong monsters",
+      "Satellite towns can be any of the 17 factions in use, including Dungeon and the Ruins, Pavilion, Forge, Courtyard and Cathedral mods (each is skipped if its mod isn't loaded)",
+      "Ring 1 top tier is 8-10.5k: about 1 in 5 of those piles can hold a major artifact",
+      "Neutral-castle ring top tier is 15-21k: about 1 in 6 of those piles can hold a relic",
+      "Layer 2 uses Coldshadow's Fantasy bands: 50-80k on the inner ring and link zones, 65-100k on the outer ring and castle zones",
+      "Four dragon junctions on layer 2, locked to Neutral so neutral dwellings (including dragons) spawn there; every gate between layers lands in one, and each has a gold mine and Stables",
+      "Gates into layer 2 now span 56-72k",
+      "Creature dwellings only spawn in start areas, each start's ring-1 zones and neutral-castle zones; the ring-1 zones next to a start copy its faction and terrain",
+      "Gold mine in every ring-1 zone, and an extra precious-resource mine in every neutral-castle zone",
+      "Town Gate in every town-less zone past ring 1 on layers 1 and 3",
+      "1v7 and 2v6: each computer start branches into one double-size ring-1 zone, and the freed zones form a new outer ring on layer 3",
+      "Computer portals to layer 2 leave from layer 3's outermost ring in every split, matching the human gates",
+      "Layer 3 same-layer portals follow layer 1's pattern; all start links are 12k"
     ]
   },
   "templates": [
