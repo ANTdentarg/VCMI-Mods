@@ -2092,7 +2092,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{
@@ -2159,7 +2162,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{
@@ -2226,7 +2232,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{
@@ -4048,7 +4057,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{
@@ -4115,7 +4127,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{
@@ -4182,7 +4197,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{
@@ -4249,7 +4267,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{
@@ -4316,7 +4337,10 @@
 					"new-pavilion:pavilion",
 					"forge:forge",
 					"courtyard:courtyard",
-					"cathedral-town:cathedral"
+					"cathedral-town:cathedral",
+					"tears-of-ashan.toa-cathedral-town:cathedralTOA",
+					"tears-of-ashan.toa-forge-town:forgeTOA",
+					"tears-of-ashan.toa-sanctuary-town:sanctuary"
 				],
 				"treasure" : [
 					{

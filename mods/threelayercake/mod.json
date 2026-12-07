@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.13.2",
+  "version": "1.13.3",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -102,6 +102,9 @@
       "Every zone that allows dwellings (starts, satellites, start-linked ring 1, neutral castles) is guaranteed one dwelling of each creature level 1-7 of its own faction, with default guards; junctions stay dragon-only",
       "Artifact caps doubled: relics max 2 in layer 1 and 3 outer zones and 4 per layer-2 zone; majors max 4 per zone on layers 1 and 3 and 6 on layer 2",
       "Layer 2 treasure bands scaled to 75% (junctions unchanged), cutting the Pandora box flood while keeping layer 2 the richest"
+    ],
+    "1.13.3": [
+      "Satellite towns can now also be Tears of Ashan's Cathedral, Forge and Sanctuary; towns from mods that aren't installed are still skipped"
     ]
   },
   "templates": [
