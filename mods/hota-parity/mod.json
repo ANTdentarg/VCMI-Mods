@@ -1,7 +1,7 @@
 {
 	"name" : "HotA Parity for Added Towns",
 	"description" : "Brings the Cathedral, Courtyard, Forge and Pavilion town mods in line with Horn of the Abyss: their heroes use Interference instead of the disabled Resistance skill, and their creature specialists scale like HotA heroes (10% per step for level 1 creatures, 20% for levels 2 to 6, 30% for the Ballista). Each part loads only when its town and the matching HotA option are enabled.",
-	"modType" : "Compatibility",
+	"modType" : "Mechanics",
 	"author" : "Claude",
 	"version" : "1.0.0",
 	"compatibility" : {
