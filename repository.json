@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.13.4",
+    "version": "1.14.0",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -109,6 +109,11 @@
       ],
       "1.13.4": [
         "Removed partial joining (joiningPercentage) from every zone: whole stacks join again. Joining stays gold-only outside the start and satellite zones. Works around a VCMI dev-build bug where a partial join into a full army desyncs the client and later crashes the game."
+      ],
+      "1.14.0": [
+        "Satellite zones grow from 8 to 12",
+        "Start areas (start and satellite zones) use three treasure tiers: 4-6k (density 4), 3-4.5k (density 12) and 1-3k (density 8), still 24 piles in all",
+        "Every zone with the guaranteed dwelling set can also roll up to two extra level 1-4 dwellings of its own faction on its own, no more often than before; levels 5-7 keep one possible extra"
       ]
     },
     "softDepends": [
