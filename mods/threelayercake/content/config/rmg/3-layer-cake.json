@@ -28,14 +28,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -151,14 +151,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -2560,14 +2560,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -2665,14 +2665,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -2770,14 +2770,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -5300,14 +5300,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -5405,14 +5405,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -5510,14 +5510,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -5615,14 +5615,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
@@ -5720,14 +5720,14 @@
 						"density" : 4
 					},
 					{
-						"min" : 3000,
-						"max" : 4500,
-						"density" : 12
+						"min" : 2400,
+						"max" : 4800,
+						"density" : 14
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 8
+						"density" : 6
 					}
 				],
 				"customObjects" : {
