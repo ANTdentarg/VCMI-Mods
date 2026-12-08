@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.14.2",
+  "version": "1.14.3",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -120,6 +120,9 @@
     "1.14.2": [
       "Start areas' top treasure tier rises to 4-8k (density 4), so more level 4 dwellings fit; major artifacts (worth 10k) still can't",
       "Dropped the 1.14.0 extra-dwelling entries: each zone is back to VCMI's default of one possible natural extra per dwelling, on top of the guaranteed set"
+    ],
+    "1.14.3": [
+      "Satellite towns can now also be Highlands (skipped if the Highlands Town mod isn't loaded)"
     ]
   },
   "templates": [
