@@ -24,7 +24,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -83,7 +83,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -615,7 +615,7 @@
 			"17" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 22,
+				"size" : 28,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -738,11 +738,12 @@
 			"19" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 22,
+				"size" : 28,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"castles" : 1
+					"castles" : 2
 				},
+				"townsAreSameType" : true,
 				"treasure" : [
 					{
 						"min" : 15000,
@@ -761,7 +762,7 @@
 					}
 				],
 				"mines" : {
-					"gems" : 1,
+					"gold" : 1,
 					"crystal" : 1
 				},
 				"monsterJoining" : {
@@ -799,8 +800,11 @@
 			"20" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 22,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
 				"treasure" : [
 					{
 						"min" : 15000,
@@ -818,14 +822,15 @@
 						"density" : 10
 					}
 				],
+				"mines" : {
+					"mercury" : 1,
+					"gems" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -841,15 +846,27 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
 			"21" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 28,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 2
+				},
+				"townsAreSameType" : true,
 				"treasure" : [
 					{
 						"min" : 15000,
@@ -867,14 +884,15 @@
 						"density" : 10
 					}
 				],
+				"mines" : {
+					"gold" : 1,
+					"mercury" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -890,15 +908,26 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
 			"22" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 22,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
 				"treasure" : [
 					{
 						"min" : 15000,
@@ -916,14 +945,15 @@
 						"density" : 10
 					}
 				],
+				"mines" : {
+					"crystal" : 1,
+					"sulfur" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -939,15 +969,27 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
 			"23" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 28,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 2
+				},
+				"townsAreSameType" : true,
 				"treasure" : [
 					{
 						"min" : 15000,
@@ -965,14 +1007,15 @@
 						"density" : 10
 					}
 				],
+				"mines" : {
+					"gold" : 1,
+					"crystal" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -988,15 +1031,26 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
 			"24" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 22,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
 				"treasure" : [
 					{
 						"min" : 15000,
@@ -1014,14 +1068,15 @@
 						"density" : 10
 					}
 				],
+				"mines" : {
+					"gems" : 1,
+					"mercury" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -1037,15 +1092,26 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
 			"25" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 22,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
 				"treasure" : [
 					{
 						"min" : 20000,
@@ -1063,14 +1129,15 @@
 						"density" : 9
 					}
 				],
+				"mines" : {
+					"gems" : 1,
+					"sulfur" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -1086,7 +1153,15 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
@@ -1142,8 +1217,11 @@
 			"27" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 22,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
 				"treasure" : [
 					{
 						"min" : 20000,
@@ -1161,14 +1239,15 @@
 						"density" : 9
 					}
 				],
+				"mines" : {
+					"sulfur" : 1,
+					"crystal" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -1184,7 +1263,15 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
@@ -1240,8 +1327,11 @@
 			"29" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 22,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
 				"treasure" : [
 					{
 						"min" : 20000,
@@ -1259,14 +1349,15 @@
 						"density" : 9
 					}
 				],
+				"mines" : {
+					"sulfur" : 1,
+					"gems" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -1282,7 +1373,15 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
@@ -1338,8 +1437,11 @@
 			"31" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 16,
+				"size" : 22,
 				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
 				"treasure" : [
 					{
 						"min" : 20000,
@@ -1357,14 +1459,15 @@
 						"density" : 9
 					}
 				],
+				"mines" : {
+					"mercury" : 1,
+					"sulfur" : 1
+				},
 				"monsterJoining" : {
 					"character" : "hostile",
 					"joinOnlyForMoney" : true
 				},
 				"customObjects" : {
-					"bannedCategories" : [
-						"dwelling"
-					],
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -1380,7 +1483,15 @@
 						}
 					],
 					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
+						"randomDwellingLvl" : {
+							"objectLvl1" : 1,
+							"objectLvl2" : 1,
+							"objectLvl3" : 1,
+							"objectLvl4" : 1,
+							"objectLvl5" : 1,
+							"objectLvl6" : 1,
+							"objectLvl7" : 1
+						}
 					}
 				}
 			},
@@ -2153,7 +2264,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -2528,7 +2639,7 @@
 			"54" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 40,
+				"size" : 46,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -2858,7 +2969,7 @@
 			"60" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 40,
+				"size" : 46,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -2968,7 +3079,7 @@
 			"62" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3091,7 +3202,7 @@
 			"64" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3214,7 +3325,7 @@
 			"66" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3337,7 +3448,7 @@
 			"68" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3399,7 +3510,7 @@
 			"69" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3522,7 +3633,7 @@
 			"71" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3645,7 +3756,7 @@
 			"73" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3738,7 +3849,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -3814,7 +3925,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -3890,7 +4001,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -3966,7 +4077,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -4042,7 +4153,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -4118,7 +4229,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -4194,7 +4305,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -5802,7 +5913,7 @@
 			"111" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6123,7 +6234,7 @@
 			"116" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6316,7 +6427,7 @@
 			"119" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6381,7 +6492,7 @@
 			"120" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6501,7 +6612,7 @@
 			{
 				"a" : "12",
 				"b" : "20",
-				"guard" : 16000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{
@@ -6513,7 +6624,7 @@
 			{
 				"a" : "13",
 				"b" : "21",
-				"guard" : 16000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
@@ -6525,7 +6636,7 @@
 			{
 				"a" : "14",
 				"b" : "22",
-				"guard" : 16000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
@@ -6537,7 +6648,7 @@
 			{
 				"a" : "15",
 				"b" : "23",
-				"guard" : 16000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{
@@ -6549,7 +6660,7 @@
 			{
 				"a" : "16",
 				"b" : "24",
-				"guard" : 16000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
@@ -6561,7 +6672,7 @@
 			{
 				"a" : "17",
 				"b" : "25",
-				"guard" : 20000,
+				"guard" : 22000,
 				"road" : "true"
 			},
 			{
@@ -6579,73 +6690,73 @@
 			{
 				"a" : "18",
 				"b" : "19",
-				"guard" : 22000,
+				"guard" : 24000,
 				"road" : "true"
 			},
 			{
 				"a" : "19",
 				"b" : "27",
-				"guard" : 20000,
+				"guard" : 22000,
 				"road" : "random"
 			},
 			{
 				"a" : "19",
 				"b" : "20",
-				"guard" : 20000,
+				"guard" : 22000,
 				"road" : "random"
 			},
 			{
 				"a" : "20",
 				"b" : "28",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
 				"a" : "20",
 				"b" : "21",
-				"guard" : 16000,
+				"guard" : 24000,
 				"road" : "true"
 			},
 			{
 				"a" : "21",
 				"b" : "29",
-				"guard" : 18000,
+				"guard" : 22000,
 				"road" : "true"
 			},
 			{
 				"a" : "21",
 				"b" : "22",
-				"guard" : 16000,
+				"guard" : 22000,
 				"road" : "random"
 			},
 			{
 				"a" : "22",
 				"b" : "30",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{
 				"a" : "22",
 				"b" : "23",
-				"guard" : 16000,
+				"guard" : 24000,
 				"road" : "true"
 			},
 			{
 				"a" : "23",
 				"b" : "31",
-				"guard" : 18000,
+				"guard" : 22000,
 				"road" : "random"
 			},
 			{
 				"a" : "23",
 				"b" : "24",
-				"guard" : 16000,
+				"guard" : 22000,
 				"road" : "random"
 			},
 			{
 				"a" : "24",
 				"b" : "32",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{
@@ -6657,13 +6768,13 @@
 			{
 				"a" : "25",
 				"b" : "33",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
 				"a" : "25",
 				"b" : "26",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
@@ -6675,19 +6786,19 @@
 			{
 				"a" : "26",
 				"b" : "27",
-				"guard" : 18000,
+				"guard" : 24000,
 				"road" : "true"
 			},
 			{
 				"a" : "27",
 				"b" : "35",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
 				"a" : "27",
 				"b" : "28",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{
@@ -6699,19 +6810,19 @@
 			{
 				"a" : "28",
 				"b" : "29",
-				"guard" : 18000,
+				"guard" : 24000,
 				"road" : "random"
 			},
 			{
 				"a" : "29",
 				"b" : "37",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{
 				"a" : "29",
 				"b" : "30",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "random"
 			},
 			{
@@ -6723,19 +6834,19 @@
 			{
 				"a" : "30",
 				"b" : "31",
-				"guard" : 18000,
+				"guard" : 24000,
 				"road" : "random"
 			},
 			{
 				"a" : "31",
 				"b" : "39",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{
 				"a" : "31",
 				"b" : "32",
-				"guard" : 18000,
+				"guard" : 20000,
 				"road" : "true"
 			},
 			{

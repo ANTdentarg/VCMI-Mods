@@ -24,7 +24,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -117,7 +117,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -661,7 +661,7 @@
 			"17" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 22,
+				"size" : 28,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -784,7 +784,7 @@
 			"19" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 22,
+				"size" : 28,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -968,7 +968,7 @@
 			"22" : {
 				"type" : "treasure",
 				"forcedLevel" : "surface",
-				"size" : 22,
+				"size" : 28,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -2077,7 +2077,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -2153,7 +2153,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -2229,7 +2229,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -2834,7 +2834,7 @@
 			"56" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -2957,7 +2957,7 @@
 			"58" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3080,7 +3080,7 @@
 			"60" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3203,7 +3203,7 @@
 			"62" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -3326,7 +3326,7 @@
 			"64" : {
 				"type" : "treasure",
 				"forcedLevel" : "automatic",
-				"size" : 20,
+				"size" : 26,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -4030,7 +4030,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -4106,7 +4106,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -4182,7 +4182,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -4258,7 +4258,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -4334,7 +4334,7 @@
 				"treasure" : [
 					{
 						"min" : 4000,
-						"max" : 8000,
+						"max" : 9500,
 						"density" : 4
 					},
 					{
@@ -5945,7 +5945,7 @@
 			"111" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6202,7 +6202,7 @@
 			"115" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6395,7 +6395,7 @@
 			"118" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6524,7 +6524,7 @@
 			"120" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 30,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
