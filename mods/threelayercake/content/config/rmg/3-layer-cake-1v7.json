@@ -4024,13 +4024,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4076,13 +4076,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4128,13 +4128,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4180,13 +4180,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4229,13 +4229,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4278,13 +4278,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4330,13 +4330,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4382,13 +4382,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4431,13 +4431,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4483,13 +4483,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4532,13 +4532,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4581,13 +4581,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4633,13 +4633,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4685,13 +4685,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4737,13 +4737,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4789,13 +4789,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4838,13 +4838,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4890,13 +4890,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					],
@@ -4945,13 +4945,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4997,13 +4997,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5046,13 +5046,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5098,13 +5098,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					],
@@ -5150,13 +5150,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5202,13 +5202,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					],
@@ -5254,13 +5254,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5306,13 +5306,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					],
@@ -5358,13 +5358,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5407,13 +5407,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5460,13 +5460,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5513,13 +5513,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5567,13 +5567,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5620,13 +5620,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5673,13 +5673,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5726,13 +5726,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5779,13 +5779,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5833,13 +5833,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5886,13 +5886,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5939,13 +5939,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5993,13 +5993,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -6047,13 +6047,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 12
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 8
 							}
 						}
 					]
