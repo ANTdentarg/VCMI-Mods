@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.18.5",
+    "version": "1.18.6",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -168,6 +168,9 @@
       ],
       "1.18.5": [
         "Layers 1 and 3: dwelling weights per level raised halfway toward target, now 115/85/70/80/70/80/75 (levels 1-7)"
+      ],
+      "1.18.6": [
+        "Layers 1 and 3: dwelling weights per level tuned from a pooled 1v7/2v6/3v5 check, now 150/100/80/85/80/85/70 (levels 1-7)"
       ]
     },
     "softDepends": [
