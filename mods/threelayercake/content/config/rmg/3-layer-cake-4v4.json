@@ -275,18 +275,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"10" : {
@@ -331,18 +320,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"11" : {
@@ -387,18 +365,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"12" : {
@@ -443,18 +410,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"13" : {
@@ -499,18 +455,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"14" : {
@@ -555,18 +500,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"15" : {
@@ -611,18 +545,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"16" : {
@@ -667,18 +590,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"17" : {
@@ -694,17 +606,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -729,18 +641,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"18" : {
@@ -755,17 +656,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -790,18 +691,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"19" : {
@@ -817,17 +707,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -852,18 +742,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"20" : {
@@ -878,17 +757,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -913,18 +792,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"21" : {
@@ -940,17 +808,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -975,18 +843,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"22" : {
@@ -1001,17 +858,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -1036,18 +893,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"23" : {
@@ -1063,17 +909,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -1098,18 +944,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"24" : {
@@ -1124,17 +959,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -1159,18 +994,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"25" : {
@@ -1185,17 +1009,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -1220,18 +1044,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"26" : {
@@ -1295,17 +1108,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -1330,18 +1143,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"28" : {
@@ -1405,17 +1207,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -1440,18 +1242,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"30" : {
@@ -1515,17 +1306,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -1550,18 +1341,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"32" : {
@@ -2351,18 +2131,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"46" : {
@@ -2407,18 +2176,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"47" : {
@@ -2463,18 +2221,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"48" : {
@@ -2519,18 +2266,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"49" : {
@@ -2575,18 +2311,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"50" : {
@@ -2631,18 +2356,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"51" : {
@@ -2687,18 +2401,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"52" : {
@@ -2743,18 +2446,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"53" : {
@@ -2770,17 +2462,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -2805,18 +2497,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"54" : {
@@ -2831,17 +2512,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -2866,18 +2547,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"55" : {
@@ -2893,17 +2563,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -2928,18 +2598,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"56" : {
@@ -2954,17 +2613,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -2989,18 +2648,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"57" : {
@@ -3016,17 +2664,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -3051,18 +2699,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"58" : {
@@ -3077,17 +2714,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -3112,18 +2749,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"59" : {
@@ -3139,17 +2765,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -3174,18 +2800,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"60" : {
@@ -3200,17 +2815,17 @@
 					{
 						"min" : 15000,
 						"max" : 21000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 10
+						"density" : 7
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 10
+						"density" : 7
 					}
 				],
 				"mines" : {
@@ -3235,18 +2850,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"61" : {
@@ -3261,17 +2865,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -3296,18 +2900,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"62" : {
@@ -3371,17 +2964,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -3406,18 +2999,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"64" : {
@@ -3481,17 +3063,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -3516,18 +3098,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"66" : {
@@ -3591,17 +3162,17 @@
 					{
 						"min" : 20000,
 						"max" : 30000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 6
 					}
 				],
 				"mines" : {
@@ -3626,18 +3197,7 @@
 								"zoneLimit" : 2
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"68" : {
@@ -5835,17 +5395,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5873,18 +5433,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"110" : {
@@ -5899,17 +5448,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5937,18 +5486,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"111" : {
@@ -5964,17 +5502,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6002,18 +5540,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"112" : {
@@ -6029,17 +5556,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6067,18 +5594,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"113" : {
@@ -6093,17 +5609,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6131,18 +5647,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"114" : {
@@ -6157,17 +5662,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6195,18 +5700,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"115" : {
@@ -6221,17 +5715,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6259,18 +5753,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"116" : {
@@ -6286,17 +5769,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6324,18 +5807,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"117" : {
@@ -6350,17 +5822,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6388,18 +5860,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"118" : {
@@ -6414,17 +5875,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6452,18 +5913,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"119" : {
@@ -6479,17 +5929,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6517,18 +5967,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			},
 			"120" : {
@@ -6543,17 +5982,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 1
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 2
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6581,18 +6020,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"randomDwellingLvl" : {
-							"objectLvl1" : 1,
-							"objectLvl2" : 1,
-							"objectLvl3" : 1,
-							"objectLvl4" : 1,
-							"objectLvl5" : 1,
-							"objectLvl6" : 1,
-							"objectLvl7" : 1
-						}
-					}
+					]
 				}
 			}
 		},

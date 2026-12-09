@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -128,6 +128,10 @@
       "Layer 1 in 1v7 and 2v6 now has 18 towns like 3v5, using 4v4's layout: the second ring is all neutral castles (alternating two and one per zone) and four zones in the third ring hold one castle each (two in 2v6), with castle-approach guards to match",
       "Zones holding two towns are 6 larger than single-town zones on every layer (28 on layer 1, 30 on layer 2, 26 on layer 3; the merged computer zones in 1v7 go from 40 to 46)",
       "Start areas' top treasure tier rises to 4-9.5k; majors (worth 10k) still can't spawn there"
+    ],
+    "1.16.0": [
+      "Guaranteed dwellings (one of each level 1-7) now only appear in start areas: start and satellite zones. Every other zone, including the start-linked ring-1 zones and all neutral-castle zones, relies on natural dwellings",
+      "Neutral-castle zones on every layer have a third fewer treasure piles: the surface castle ring drops from 26 to 18 piles, outer castle zones from 17 to 11, layer-2 castle zones from 8 to 5"
     ]
   },
   "templates": [
