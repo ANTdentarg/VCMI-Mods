@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.18.4",
+  "version": "1.18.5",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -164,6 +164,9 @@
     "1.18.4": [
       "Start areas: top treasure tier is now 5-9.5k at density 4 (was 4.5-9.5k), so every top-tier pile can hold a minor artifact; aiming for about 4-4.5 minors per start area",
       "Layers 1 and 3: dwelling weights per level re-scaled to 90/70/65/70/65/80/65 (levels 1-7), still aiming for about 1.7 each of levels 1-5 and 1.3 each of levels 6-7 per zone"
+    ],
+    "1.18.5": [
+      "Layers 1 and 3: dwelling weights per level raised halfway toward target, now 115/85/70/80/70/80/75 (levels 1-7)"
     ]
   },
   "templates": [
