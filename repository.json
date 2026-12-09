@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.18.0",
+    "version": "1.18.1",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -149,6 +149,9 @@
         "Layer 2 town zones aim for 2-3 level 6 and 2-3 level 7 dwellings each: their own level 6 and 7 dwellings roll at double weight with a cap of 3 per zone (no guaranteed dwellings); relic cap 6",
         "Layer 2 treasure zones: relic cap 8",
         "Every layer 2 zone gets a 1.5-3k treasure-class tier (density 2)"
+      ],
+      "1.18.1": [
+        "Layer 2 town zones: level 6 and 7 dwellings roll at weight 100 (was 80), still capped at 3 per level per zone"
       ]
     },
     "softDepends": [
