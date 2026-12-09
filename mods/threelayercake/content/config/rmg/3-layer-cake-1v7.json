@@ -25,7 +25,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -84,7 +84,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -288,6 +288,55 @@
 							"rmg" : {
 								"zoneLimit" : 4
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -337,6 +386,55 @@
 							"type" : "randomArtifactMajor",
 							"rmg" : {
 								"zoneLimit" : 4
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -682,6 +780,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -736,6 +883,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -793,6 +989,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -847,6 +1092,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -904,6 +1198,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -958,6 +1301,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -1015,6 +1407,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -1070,6 +1511,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -1124,6 +1614,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -1234,6 +1773,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -1343,6 +1931,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -1451,6 +2088,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -2301,7 +2987,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -2392,6 +3078,55 @@
 							"type" : "randomArtifactMajor",
 							"rmg" : {
 								"zoneLimit" : 4
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -2502,6 +3237,55 @@
 							"rmg" : {
 								"zoneLimit" : 4
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -2610,6 +3394,55 @@
 							"type" : "randomArtifactMajor",
 							"rmg" : {
 								"zoneLimit" : 4
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -2720,6 +3553,55 @@
 							"rmg" : {
 								"zoneLimit" : 4
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -2828,6 +3710,55 @@
 							"type" : "randomArtifactMajor",
 							"rmg" : {
 								"zoneLimit" : 4
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -2938,6 +3869,55 @@
 							"rmg" : {
 								"zoneLimit" : 4
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3046,6 +4026,55 @@
 							"type" : "randomArtifactMajor",
 							"rmg" : {
 								"zoneLimit" : 4
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -3157,6 +4186,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3211,6 +4289,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -3268,6 +4395,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3322,6 +4498,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -3379,6 +4604,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3433,6 +4707,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -3490,6 +4813,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3546,6 +4918,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3600,6 +5021,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -3657,6 +5127,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3711,6 +5230,55 @@
 							"type" : "randomArtifactRelic",
 							"rmg" : {
 								"zoneLimit" : 2
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
 							}
 						}
 					]
@@ -3768,6 +5336,55 @@
 							"rmg" : {
 								"zoneLimit" : 2
 							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl1",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl2",
+							"rmg" : {
+								"rarity" : 45
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl3",
+							"rmg" : {
+								"rarity" : 50
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl4",
+							"rmg" : {
+								"rarity" : 40
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl5",
+							"rmg" : {
+								"rarity" : 60
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 55
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 50
+							}
 						}
 					]
 				}
@@ -3807,7 +5424,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -3883,7 +5500,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -3959,7 +5576,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -4035,7 +5652,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -4111,7 +5728,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -4187,7 +5804,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,
@@ -4263,7 +5880,7 @@
 					{
 						"min" : 4500,
 						"max" : 9500,
-						"density" : 5
+						"density" : 4
 					},
 					{
 						"min" : 2400,

@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.18.2",
+    "version": "1.18.3",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -156,6 +156,11 @@
       "1.18.2": [
         "Layer 2 town zones: level 6 and 7 dwellings roll at weight 200 (was 100), still capped at 3 per level per zone",
         "Start areas: top treasure tier is now 4.5-9.5k at density 5 (was 4-9.5k at 4), aiming for about 3.5-4 minor artifacts per start area; majors still can't appear"
+      ],
+      "1.18.3": [
+        "Start areas: top treasure tier density back to 4 (4.5-9.5k kept), aiming for about 3.5 minor artifacts per start area",
+        "Layers 1 and 3: zones that allow dwellings (outside start areas) weight their natural dwellings per level to average about 1.7 each of levels 1-5 and 1.3 each of levels 6-7 per zone",
+        "The 3v5 template file is renamed to 3-layer-cake-3v5.json to match the others; the template itself is unchanged"
       ]
     },
     "softDepends": [
@@ -164,7 +169,7 @@
     ],
     "contact": "https://github.com/ANTdentarg/VCMI-Mods",
     "download": "https://raw.githubusercontent.com/ANTdentarg/VCMI-Mods/main/downloads/threelayercake.zip",
-    "size": 25
+    "size": 29
   },
   "hota-parity": {
     "name": "HotA Parity for Added Towns",
