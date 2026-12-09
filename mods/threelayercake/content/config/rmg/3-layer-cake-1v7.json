@@ -3993,17 +3993,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4024,13 +4024,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4045,17 +4045,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4076,13 +4076,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4097,17 +4097,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4128,13 +4128,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4149,17 +4149,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4180,13 +4180,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4201,17 +4201,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4229,13 +4229,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4250,17 +4250,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4278,13 +4278,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4299,17 +4299,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4330,13 +4330,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4351,17 +4351,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4382,13 +4382,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4403,17 +4403,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4431,13 +4431,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4452,17 +4452,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4483,13 +4483,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4504,17 +4504,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4532,13 +4532,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4553,17 +4553,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4581,13 +4581,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4602,17 +4602,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4633,13 +4633,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4654,17 +4654,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4685,13 +4685,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4706,17 +4706,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4737,13 +4737,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4758,17 +4758,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4789,13 +4789,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4810,17 +4810,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4838,13 +4838,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4914,17 +4914,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4945,13 +4945,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -4966,17 +4966,17 @@
 					{
 						"min" : 49000,
 						"max" : 75000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 11000,
 						"max" : 19000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -4997,13 +4997,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -5018,17 +5018,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -5046,13 +5046,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -5122,17 +5122,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -5150,13 +5150,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -5226,17 +5226,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -5254,13 +5254,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -5330,17 +5330,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -5358,13 +5358,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 9
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
 							}
 						}
 					]
@@ -5379,17 +5379,17 @@
 					{
 						"min" : 37500,
 						"max" : 60000,
-						"density" : 2
+						"density" : 3
 					},
 					{
 						"min" : 22500,
 						"max" : 37500,
-						"density" : 3
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 11000,
-						"density" : 3
+						"density" : 5
 					}
 				],
 				"terrainTypes" : [
@@ -5407,6 +5407,64 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
+								"zoneLimit" : 9
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"zoneLimit" : 6
+							}
+						}
+					]
+				}
+			},
+			"109" : {
+				"type" : "treasure",
+				"forcedLevel" : "underground",
+				"size" : 18,
+				"monsters" : "strong",
+				"neutralTowns" : {
+					"castles" : 1
+				},
+				"treasure" : [
+					{
+						"min" : 30000,
+						"max" : 45000,
+						"density" : 1
+					},
+					{
+						"min" : 15000,
+						"max" : 25000,
+						"density" : 2
+					},
+					{
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
+						"density" : 2
+					}
+				],
+				"mines" : {
+					"mercury" : 1
+				},
+				"terrainTypes" : [
+					"core:subterra"
+				],
+				"matchTerrainToTown" : false,
+				"monsterJoining" : {
+					"character" : "hostile",
+					"joinOnlyForMoney" : true
+				},
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "randomArtifactMajor",
+							"rmg" : {
 								"zoneLimit" : 6
 							}
 						},
@@ -5419,81 +5477,33 @@
 					]
 				}
 			},
-			"109" : {
-				"type" : "treasure",
-				"forcedLevel" : "underground",
-				"size" : 24,
-				"monsters" : "strong",
-				"neutralTowns" : {
-					"castles" : 1
-				},
-				"treasure" : [
-					{
-						"min" : 49000,
-						"max" : 75000,
-						"density" : 1
-					},
-					{
-						"min" : 37500,
-						"max" : 60000,
-						"density" : 2
-					},
-					{
-						"min" : 11000,
-						"max" : 19000,
-						"density" : 2
-					}
-				],
-				"mines" : {
-					"mercury" : 1
-				},
-				"terrainTypes" : [
-					"core:subterra"
-				],
-				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true
-				},
-				"customObjects" : {
-					"commonObjects" : [
-						{
-							"type" : "randomArtifactMajor",
-							"rmg" : {
-								"zoneLimit" : 9
-							}
-						},
-						{
-							"type" : "randomArtifactRelic",
-							"rmg" : {
-								"zoneLimit" : 6
-							}
-						}
-					]
-				}
-			},
 			"110" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 18,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 1
 				},
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5513,13 +5523,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5528,7 +5538,7 @@
 			"111" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 30,
+				"size" : 24,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -5536,18 +5546,23 @@
 				"townsAreSameType" : true,
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5567,13 +5582,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5582,25 +5597,30 @@
 			"112" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 18,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 1
 				},
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5620,13 +5640,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5635,25 +5655,30 @@
 			"113" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 18,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 1
 				},
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5673,13 +5698,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5688,25 +5713,30 @@
 			"114" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 18,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 1
 				},
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5726,13 +5756,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5741,25 +5771,30 @@
 			"115" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 18,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 1
 				},
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5779,13 +5814,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5794,7 +5829,7 @@
 			"116" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 30,
+				"size" : 24,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -5802,18 +5837,23 @@
 				"townsAreSameType" : true,
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5833,13 +5873,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5848,25 +5888,30 @@
 			"117" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 18,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 1
 				},
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5886,13 +5931,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5901,25 +5946,30 @@
 			"118" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 24,
+				"size" : 18,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 1
 				},
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5939,13 +5989,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -5954,7 +6004,7 @@
 			"119" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 30,
+				"size" : 24,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -5962,18 +6012,23 @@
 				"townsAreSameType" : true,
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -5993,13 +6048,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
@@ -6008,7 +6063,7 @@
 			"120" : {
 				"type" : "treasure",
 				"forcedLevel" : "underground",
-				"size" : 30,
+				"size" : 24,
 				"monsters" : "strong",
 				"neutralTowns" : {
 					"castles" : 2
@@ -6016,18 +6071,23 @@
 				"townsAreSameType" : true,
 				"treasure" : [
 					{
-						"min" : 49000,
-						"max" : 75000,
+						"min" : 30000,
+						"max" : 45000,
 						"density" : 1
 					},
 					{
-						"min" : 37500,
-						"max" : 60000,
+						"min" : 15000,
+						"max" : 25000,
 						"density" : 2
 					},
 					{
-						"min" : 11000,
-						"max" : 19000,
+						"min" : 7500,
+						"max" : 11000,
+						"density" : 2
+					},
+					{
+						"min" : 3000,
+						"max" : 9000,
 						"density" : 2
 					}
 				],
@@ -6047,13 +6107,13 @@
 						{
 							"type" : "randomArtifactMajor",
 							"rmg" : {
-								"zoneLimit" : 9
+								"zoneLimit" : 6
 							}
 						},
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 4
 							}
 						}
 					]
