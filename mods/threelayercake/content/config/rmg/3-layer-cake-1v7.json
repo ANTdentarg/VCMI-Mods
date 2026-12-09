@@ -23,9 +23,9 @@
 				},
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -82,9 +82,9 @@
 				},
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -2299,9 +2299,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -3805,9 +3805,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -3881,9 +3881,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -3957,9 +3957,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -4033,9 +4033,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -4109,9 +4109,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -4185,9 +4185,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -4261,9 +4261,9 @@
 				],
 				"treasure" : [
 					{
-						"min" : 4000,
+						"min" : 4500,
 						"max" : 9500,
-						"density" : 4
+						"density" : 5
 					},
 					{
 						"min" : 2400,
@@ -5943,7 +5943,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -5951,7 +5951,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6022,7 +6022,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6030,7 +6030,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6102,7 +6102,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6110,7 +6110,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6181,7 +6181,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6189,7 +6189,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6260,7 +6260,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6268,7 +6268,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6339,7 +6339,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6347,7 +6347,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6418,7 +6418,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6426,7 +6426,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6498,7 +6498,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6506,7 +6506,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6577,7 +6577,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6585,7 +6585,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6656,7 +6656,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6664,7 +6664,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6736,7 +6736,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6744,7 +6744,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
@@ -6816,7 +6816,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl6",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						},
@@ -6824,7 +6824,7 @@
 							"type" : "randomDwellingLvl",
 							"subtype" : "objectLvl7",
 							"rmg" : {
-								"rarity" : 100,
+								"rarity" : 200,
 								"zoneLimit" : 3
 							}
 						}
