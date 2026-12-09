@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.17.0",
+  "version": "1.18.0",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -142,6 +142,12 @@
     "1.17.0": [
       "Layer 2 town zones are smaller (18, or 24 with two towns) and less rich: 30-45k, 15-25k and 7.5-11k tiers plus a new 3-9k tier, so their natural dwellings lean toward levels 1-5 instead of 6-7; artifact caps there return to 4 relics and 6 majors",
       "Layer 2 treasure zones (not junctions) carry most of the layer's artifacts: 50% more treasure density and caps of 6 relics and 9 majors"
+    ],
+    "1.18.0": [
+      "Layers 1 and 3: every zone outside the start areas gets a 500-3,000 pickup tier (density 2) so small pickups take up some of the space obstacles used to fill",
+      "Layer 2 town zones aim for 2-3 level 6 and 2-3 level 7 dwellings each: their own level 6 and 7 dwellings roll at double weight with a cap of 3 per zone (no guaranteed dwellings); relic cap 6",
+      "Layer 2 treasure zones: relic cap 8",
+      "Every layer 2 zone gets a 1.5-3k treasure-class tier (density 2)"
     ]
   },
   "templates": [

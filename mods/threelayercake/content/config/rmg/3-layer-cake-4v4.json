@@ -253,6 +253,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -298,6 +303,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -343,6 +353,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -388,6 +403,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -433,6 +453,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -478,6 +503,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -523,6 +553,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -568,6 +603,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -617,6 +657,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -667,6 +712,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -718,6 +768,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -768,6 +823,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -819,6 +879,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -869,6 +934,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -920,6 +990,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -970,6 +1045,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -1020,6 +1100,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -1067,6 +1152,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1119,6 +1209,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -1166,6 +1261,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1218,6 +1318,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -1265,6 +1370,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1317,6 +1427,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -1364,6 +1479,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1413,6 +1533,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1462,6 +1587,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1511,6 +1641,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1560,6 +1695,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1609,6 +1749,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1658,6 +1803,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1707,6 +1857,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -1756,6 +1911,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -2109,6 +2269,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2154,6 +2319,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2199,6 +2369,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2244,6 +2419,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2289,6 +2469,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2334,6 +2519,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2379,6 +2569,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2424,6 +2619,11 @@
 						"min" : 4000,
 						"max" : 6000,
 						"density" : 12
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2473,6 +2673,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2523,6 +2728,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2574,6 +2784,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2624,6 +2839,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2675,6 +2895,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2725,6 +2950,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2776,6 +3006,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2826,6 +3061,11 @@
 						"min" : 3000,
 						"max" : 6000,
 						"density" : 7
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2876,6 +3116,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -2923,6 +3168,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -2975,6 +3225,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -3022,6 +3277,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3074,6 +3334,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -3121,6 +3386,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3173,6 +3443,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -3220,6 +3495,11 @@
 						"min" : 7500,
 						"max" : 10000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3269,6 +3549,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3318,6 +3603,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3367,6 +3657,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3416,6 +3711,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3465,6 +3765,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3514,6 +3819,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3563,6 +3873,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3612,6 +3927,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 9
+					},
+					{
+						"min" : 500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"monsterJoining" : {
@@ -3965,6 +4285,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -3991,7 +4316,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4017,6 +4342,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4040,7 +4370,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4066,6 +4396,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4092,7 +4427,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4118,6 +4453,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4141,7 +4481,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4167,6 +4507,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4193,7 +4538,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4219,6 +4564,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4245,7 +4595,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4271,6 +4621,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4294,7 +4649,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4320,6 +4675,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4346,7 +4706,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4372,6 +4732,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4398,7 +4763,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4424,6 +4789,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4447,7 +4817,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4473,6 +4843,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4499,7 +4874,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4525,6 +4900,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4551,7 +4931,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4577,6 +4957,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4603,7 +4988,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4629,6 +5014,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4652,7 +5042,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4678,6 +5068,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4704,7 +5099,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4730,6 +5125,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4756,7 +5156,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4782,6 +5182,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4808,7 +5213,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4834,6 +5239,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4860,7 +5270,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4886,6 +5296,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4912,7 +5327,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4938,6 +5353,11 @@
 						"min" : 11000,
 						"max" : 19000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -4961,7 +5381,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -4987,6 +5407,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -5010,7 +5435,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5036,6 +5461,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 3
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5091,6 +5521,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 3
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5146,6 +5581,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -5169,7 +5609,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5195,6 +5635,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 3
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5250,6 +5695,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -5273,7 +5723,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5299,6 +5749,11 @@
 						"min" : 7500,
 						"max" : 11000,
 						"density" : 5
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"terrainTypes" : [
@@ -5322,7 +5777,7 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 6
+								"zoneLimit" : 8
 							}
 						}
 					]
@@ -5348,6 +5803,11 @@
 						"min" : 10000,
 						"max" : 15000,
 						"density" : 3
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5411,6 +5871,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5435,7 +5900,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5469,6 +5950,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5493,7 +5979,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5528,6 +6030,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5552,7 +6059,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5587,6 +6110,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5611,7 +6139,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5645,6 +6189,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5669,7 +6218,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5703,6 +6268,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5727,7 +6297,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5761,6 +6347,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5785,7 +6376,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5820,6 +6427,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5844,7 +6456,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5878,6 +6506,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5902,7 +6535,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5936,6 +6585,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -5960,7 +6614,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -5995,6 +6665,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6019,7 +6694,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
@@ -6053,6 +6744,11 @@
 						"min" : 3000,
 						"max" : 9000,
 						"density" : 2
+					},
+					{
+						"min" : 1500,
+						"max" : 3000,
+						"density" : 2
 					}
 				],
 				"mines" : {
@@ -6077,7 +6773,23 @@
 						{
 							"type" : "randomArtifactRelic",
 							"rmg" : {
-								"zoneLimit" : 4
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl6",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
+							}
+						},
+						{
+							"type" : "randomDwellingLvl",
+							"subtype" : "objectLvl7",
+							"rmg" : {
+								"rarity" : 80,
+								"zoneLimit" : 3
 							}
 						}
 					]
