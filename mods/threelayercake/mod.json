@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.16.1",
+  "version": "1.16.2",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -135,6 +135,9 @@
     ],
     "1.16.1": [
       "Layer 2 artifact caps doubled: up to 8 relics and 12 majors per zone (was 4 and 6), so artifacts take a bigger share of layer 2's large piles"
+    ],
+    "1.16.2": [
+      "Layer 2 artifact caps: town zones allow 6 relics and 9 majors (50% above the old 4 and 6); every other layer-2 zone is back to 4 relics and 6 majors, replacing 1.16.1's doubled caps"
     ]
   },
   "templates": [
