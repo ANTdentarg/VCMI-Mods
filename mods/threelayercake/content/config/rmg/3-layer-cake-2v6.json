@@ -253,12 +253,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -291,8 +291,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 90,
-								"zoneLimit" : 2
+								"rarity" : 105,
+								"zoneLimit" : 3
 							}
 						},
 						{
@@ -300,8 +300,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 120,
-								"zoneLimit" : 3
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -309,8 +309,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 150,
-								"zoneLimit" : 3
+								"rarity" : 135,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -318,8 +318,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 190,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -327,8 +327,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 180,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -336,8 +336,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 210,
+								"zoneLimit" : 2
 							}
 						},
 						{
@@ -345,8 +345,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 320,
+								"zoneLimit" : 2
 							}
 						}
 					],
@@ -372,12 +372,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -410,8 +410,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 90,
-								"zoneLimit" : 2
+								"rarity" : 105,
+								"zoneLimit" : 3
 							}
 						},
 						{
@@ -419,8 +419,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 120,
-								"zoneLimit" : 3
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -428,8 +428,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 150,
-								"zoneLimit" : 3
+								"rarity" : 135,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -437,8 +437,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 190,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -446,8 +446,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 180,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -455,8 +455,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 210,
+								"zoneLimit" : 2
 							}
 						},
 						{
@@ -464,8 +464,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 320,
+								"zoneLimit" : 2
 							}
 						}
 					],
@@ -587,12 +587,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -625,8 +625,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 90,
-								"zoneLimit" : 2
+								"rarity" : 105,
+								"zoneLimit" : 3
 							}
 						},
 						{
@@ -634,8 +634,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 120,
-								"zoneLimit" : 3
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -643,8 +643,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 150,
-								"zoneLimit" : 3
+								"rarity" : 135,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -652,8 +652,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 190,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -661,8 +661,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 180,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -670,8 +670,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 210,
+								"zoneLimit" : 2
 							}
 						},
 						{
@@ -679,8 +679,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 320,
+								"zoneLimit" : 2
 							}
 						}
 					],
@@ -706,12 +706,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -744,8 +744,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 90,
-								"zoneLimit" : 2
+								"rarity" : 105,
+								"zoneLimit" : 3
 							}
 						},
 						{
@@ -753,8 +753,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 120,
-								"zoneLimit" : 3
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -762,8 +762,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 150,
-								"zoneLimit" : 3
+								"rarity" : 135,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -771,8 +771,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 190,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -780,8 +780,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 165,
-								"zoneLimit" : 3
+								"rarity" : 180,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -789,8 +789,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 210,
+								"zoneLimit" : 2
 							}
 						},
 						{
@@ -798,8 +798,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 195,
-								"zoneLimit" : 1
+								"rarity" : 320,
+								"zoneLimit" : 2
 							}
 						}
 					],
@@ -3089,12 +3089,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -3127,8 +3127,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 60,
-								"zoneLimit" : 4
+								"rarity" : 70,
+								"zoneLimit" : 6
 							}
 						},
 						{
@@ -3136,8 +3136,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 80,
-								"zoneLimit" : 6
+								"rarity" : 95,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3145,8 +3145,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 100,
-								"zoneLimit" : 6
+								"rarity" : 90,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3154,8 +3154,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 125,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3163,8 +3163,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 120,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3172,8 +3172,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -3181,8 +3181,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 215,
+								"zoneLimit" : 4
 							}
 						}
 					],
@@ -3262,12 +3262,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -3300,8 +3300,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 60,
-								"zoneLimit" : 4
+								"rarity" : 70,
+								"zoneLimit" : 6
 							}
 						},
 						{
@@ -3309,8 +3309,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 80,
-								"zoneLimit" : 6
+								"rarity" : 95,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3318,8 +3318,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 100,
-								"zoneLimit" : 6
+								"rarity" : 90,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3327,8 +3327,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 125,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3336,8 +3336,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 120,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3345,8 +3345,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -3354,8 +3354,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 215,
+								"zoneLimit" : 4
 							}
 						}
 					],
@@ -3438,12 +3438,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 5
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 500,
@@ -3478,8 +3478,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 60,
-								"zoneLimit" : 4
+								"rarity" : 70,
+								"zoneLimit" : 6
 							}
 						},
 						{
@@ -3487,8 +3487,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 80,
-								"zoneLimit" : 6
+								"rarity" : 95,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3496,8 +3496,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 100,
-								"zoneLimit" : 6
+								"rarity" : 90,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3505,8 +3505,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 125,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3514,8 +3514,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 120,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3523,8 +3523,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -3532,8 +3532,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 215,
+								"zoneLimit" : 4
 							}
 						}
 					],
@@ -3613,12 +3613,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -3651,8 +3651,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 60,
-								"zoneLimit" : 4
+								"rarity" : 70,
+								"zoneLimit" : 6
 							}
 						},
 						{
@@ -3660,8 +3660,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 80,
-								"zoneLimit" : 6
+								"rarity" : 95,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3669,8 +3669,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 100,
-								"zoneLimit" : 6
+								"rarity" : 90,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3678,8 +3678,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 125,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3687,8 +3687,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 120,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3696,8 +3696,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -3705,8 +3705,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 215,
+								"zoneLimit" : 4
 							}
 						}
 					],
@@ -3786,12 +3786,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 14
 					},
 					{
 						"min" : 500,
@@ -3824,8 +3824,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 60,
-								"zoneLimit" : 4
+								"rarity" : 70,
+								"zoneLimit" : 6
 							}
 						},
 						{
@@ -3833,8 +3833,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 80,
-								"zoneLimit" : 6
+								"rarity" : 95,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3842,8 +3842,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 100,
-								"zoneLimit" : 6
+								"rarity" : 90,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3851,8 +3851,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 125,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3860,8 +3860,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 120,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -3869,8 +3869,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -3878,8 +3878,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 215,
+								"zoneLimit" : 4
 							}
 						}
 					],
@@ -3962,12 +3962,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 5
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 8
+						"density" : 9
 					},
 					{
 						"min" : 500,
@@ -4002,8 +4002,8 @@
 							"subtype" : "objectLvl1",
 							"rmg" : {
 								"value" : 3000,
-								"rarity" : 60,
-								"zoneLimit" : 4
+								"rarity" : 70,
+								"zoneLimit" : 6
 							}
 						},
 						{
@@ -4011,8 +4011,8 @@
 							"subtype" : "objectLvl2",
 							"rmg" : {
 								"value" : 4000,
-								"rarity" : 80,
-								"zoneLimit" : 6
+								"rarity" : 95,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -4020,8 +4020,8 @@
 							"subtype" : "objectLvl3",
 							"rmg" : {
 								"value" : 5000,
-								"rarity" : 100,
-								"zoneLimit" : 6
+								"rarity" : 90,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -4029,8 +4029,8 @@
 							"subtype" : "objectLvl4",
 							"rmg" : {
 								"value" : 6500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 125,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -4038,8 +4038,8 @@
 							"subtype" : "objectLvl5",
 							"rmg" : {
 								"value" : 7500,
-								"rarity" : 110,
-								"zoneLimit" : 6
+								"rarity" : 120,
+								"zoneLimit" : 8
 							}
 						},
 						{
@@ -4047,8 +4047,8 @@
 							"subtype" : "objectLvl6",
 							"rmg" : {
 								"value" : 9000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 140,
+								"zoneLimit" : 4
 							}
 						},
 						{
@@ -4056,8 +4056,8 @@
 							"subtype" : "objectLvl7",
 							"rmg" : {
 								"value" : 10000,
-								"rarity" : 130,
-								"zoneLimit" : 2
+								"rarity" : 215,
+								"zoneLimit" : 4
 							}
 						}
 					],
