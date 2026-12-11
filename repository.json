@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.19.0",
+    "version": "1.19.1",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -177,6 +177,9 @@
         "Ring-1 zones: each guarantees 1 level 6 and 1 level 7 dwelling, with per-zone caps of 2/3/3/3/3/2/2 (levels 1-7); single large computer ring-1 zones get double",
         "Guards: every guarded link now matches the hardest treasure-pile guard its zones can roll on a Strong lobby, plus 10% (start to ring-1 13k, neutral castle zones 27k, outer treasure zones 39-45.5k, layer gates 131k)",
         "Layer 2: links between layer-2 zones are no longer guarded"
+      ],
+      "1.19.1": [
+        "Human ring-1 zones (size 16): dwelling weights raised 50% (90/120/150/165/165/195/195), so a pair of them matches a computer's single large ring-1 zone"
       ]
     },
     "softDepends": [
