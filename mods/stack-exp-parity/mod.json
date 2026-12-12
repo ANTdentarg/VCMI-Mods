@@ -1,6 +1,6 @@
 {
 	"name": "Stack Experience Parity",
-	"description": "Brings stack experience for the HotA towns and the Cathedral, Courtyard, Forge and Pavilion mods in line with WoG: every creature gets the full WoG stat growth for its level, and typos and soon-to-be-removed bonus types are fixed. Special abilities are left as each mod made them. Each town or creature mod has its own submod: it loads only when that mod is enabled, and you can turn it off if that mod ships its own stack experience update.",
+	"description": "Brings stack experience for the HotA towns and the Cathedral, Courtyard, Forge and Pavilion mods in line with WoG: every creature gets the full WoG stat growth for its level, and typos and soon-to-be-removed bonus types are fixed. Special abilities are left as each mod made them. Each submod replaces its creatures' whole stack experience table, so turn it off when that creature mod ships its own update.",
 	"modType": "Mechanics",
 	"author": "Claude",
 	"version": "1.1.0",
@@ -16,8 +16,8 @@
 			"Initial release: full WoG stat growth for HotA Cove, Factory and Bulwark creatures, Cathedral, Courtyard, Forge and Pavilion creatures, the Dunes neutrals and the Forge and Pavilion war machines; fixes Jabberwock and Stormbird typos and the Ancient Behemoth speed dip, and renames the deprecated COMBAT_EVENT_TRIGGER"
 		],
 		"1.1.0": [
-			"Each part is now a submod you can switch on or off in the launcher: turn one off when its town or creature mod ships its own stack experience update, so this mod doesn't overwrite it",
-			"Bounty Hunter and Gunslinger are left exactly as the Factory mod ships them"
+			"Split into submods you can turn off one by one when a creature mod ships its own stack experience: HotA (Cove, Factory and Bulwark parts), Cathedral, Courtyard, Forge, Pavilion (with its Dunes neutrals) and WoG: Ancient Behemoth fix",
+			"Bounty Hunter and Gunslinger are back to HotA's own stack experience"
 		]
 	}
 }

@@ -1,0 +1,14 @@
+{
+	"name": "HotA: Bulwark",
+	"description": "Bulwark part; loads with the Bulwark town.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.1.0",
+	"depends": [
+		"hota.bulwark",
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}

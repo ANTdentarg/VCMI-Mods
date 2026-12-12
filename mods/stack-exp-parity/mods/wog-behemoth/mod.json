@@ -1,6 +1,6 @@
 {
 	"name": "WoG: Ancient Behemoth fix",
-	"description": "Fixes the speed dip at rank 7 in the WoG port. Replaces these creatures' whole stack experience tables, so turn this off if Wake of Gods ships its own stack experience update.",
+	"description": "Fixes the Ancient Behemoth speed dip at rank 7 in WoG Stack Experience.",
 	"modType": "Mechanics",
 	"author": "Claude",
 	"version": "1.1.0",

@@ -1,0 +1,11 @@
+{
+	"name": "HotA",
+	"description": "Cove, Factory and Bulwark creatures get WoG-complete stack experience. Turn off if HotA ships its own fixes.",
+	"modType": "Mechanics",
+	"author": "Claude",
+	"version": "1.1.0",
+	"depends": [
+		"hota",
+		"wake-of-gods.stackexperience"
+	]
+}

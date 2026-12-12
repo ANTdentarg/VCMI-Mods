@@ -1,0 +1,14 @@
+{
+	"name": "HotA: Cove",
+	"description": "Cove part; loads with the Cove town.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.1.0",
+	"depends": [
+		"hota.cove",
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}
