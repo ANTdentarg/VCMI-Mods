@@ -1,0 +1,14 @@
+{
+	"name": "Pavilion",
+	"description": "Pavilion creatures and the Emergency Tent get WoG-complete stack experience.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.0.0",
+	"depends": [
+		"new-pavilion",
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}

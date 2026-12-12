@@ -1,0 +1,13 @@
+{
+	"name": "WoG: Ancient Behemoth fix",
+	"description": "Fixes the speed dip at rank 7 in the WoG port.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.0.0",
+	"depends": [
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}

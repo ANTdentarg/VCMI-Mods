@@ -1,0 +1,14 @@
+{
+	"name": "Forge",
+	"description": "Forge creatures, the Alien and the Supply Cart get WoG-complete stack experience.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.0.0",
+	"depends": [
+		"forge",
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}

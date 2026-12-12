@@ -1,0 +1,14 @@
+{
+	"name": "Cathedral",
+	"description": "Cathedral creatures get WoG-complete stack experience.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.0.0",
+	"depends": [
+		"cathedral-town",
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}

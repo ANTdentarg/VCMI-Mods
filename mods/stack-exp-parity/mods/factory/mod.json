@@ -1,0 +1,14 @@
+{
+	"name": "Factory",
+	"description": "Factory creatures get WoG-complete stack experience.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.0.0",
+	"depends": [
+		"hota.factory",
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}

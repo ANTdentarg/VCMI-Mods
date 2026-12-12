@@ -1,0 +1,19 @@
+{
+	"name": "Stack Experience Parity",
+	"description": "Brings stack experience for the HotA towns and the Cathedral, Courtyard, Forge and Pavilion mods in line with WoG: every creature gets the full WoG stat growth for its level, and copy-paste errors, typos and soon-to-be-removed bonus types are fixed. Special abilities are left as each mod made them. Each part loads only when its town or creature mod is enabled.",
+	"modType": "Mechanics",
+	"author": "Claude",
+	"version": "1.0.0",
+	"depends": [
+		"wake-of-gods.stackexperience"
+	],
+	"compatibility": {
+		"min": "1.8.0",
+		"max": "1.8.99"
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	}
+}

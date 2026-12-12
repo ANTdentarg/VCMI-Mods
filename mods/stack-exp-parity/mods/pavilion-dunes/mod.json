@@ -1,0 +1,14 @@
+{
+	"name": "Pavilion: Dunes neutrals",
+	"description": "Desert Dwarf and Carpet Whisperer get WoG-complete stack experience.",
+	"modType": "Compatibility",
+	"author": "Claude",
+	"version": "1.0.0",
+	"depends": [
+		"new-pavilion.dunes-terrain",
+		"wake-of-gods.stackexperience"
+	],
+	"creatures": [
+		"config/creatures.json"
+	]
+}
