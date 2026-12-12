@@ -1,9 +1,9 @@
 {
 	"name": "Factory",
-	"description": "Factory creatures get WoG-complete stack experience.",
-	"modType": "Compatibility",
+	"description": "Factory creatures get WoG-complete stack experience; Bounty Hunter and Gunslinger are left as the Factory mod ships them. Replaces these creatures' whole stack experience tables, so turn this off if HotA ships its own stack experience update.",
+	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"depends": [
 		"hota.factory",
 		"wake-of-gods.stackexperience"
