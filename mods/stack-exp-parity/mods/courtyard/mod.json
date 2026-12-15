@@ -1,9 +1,9 @@
 {
 	"name": "Courtyard",
-	"description": "Courtyard creatures get WoG-complete stack experience. Turn off if the Courtyard mod ships its own fixes.",
+	"description": "Fixes the Jabberwock speed dip and deprecated bonus names, and gives the Camera Obscura and Potion Cart stack experience. Turn off if the Courtyard mod ships its own fixes.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"depends": [
 		"courtyard",
 		"wake-of-gods.stackexperience"

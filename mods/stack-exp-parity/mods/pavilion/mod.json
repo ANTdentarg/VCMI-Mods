@@ -1,9 +1,9 @@
 {
 	"name": "Pavilion",
-	"description": "Pavilion creatures and the Emergency Tent get WoG-complete stack experience. Turn off if the Pavilion mod ships its own fixes.",
+	"description": "Gives Pavilion's Emergency Tent stack experience. Turn off if the Pavilion mod ships its own fixes.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"depends": [
 		"new-pavilion",
 		"wake-of-gods.stackexperience"

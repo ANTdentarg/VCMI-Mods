@@ -3,7 +3,7 @@
 	"description": "Fixes the Ancient Behemoth speed dip at rank 7 in WoG Stack Experience.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"depends": [
 		"wake-of-gods.stackexperience"
 	],

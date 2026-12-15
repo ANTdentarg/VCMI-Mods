@@ -1,9 +1,9 @@
 {
 	"name": "Forge",
-	"description": "Forge creatures, the Alien and the Supply Cart get WoG-complete stack experience. Turn off if the Forge mod ships its own fixes.",
+	"description": "Fills missing stack experience rows for Forge creatures, the Alien and the Supply Cart. Turn off if the Forge mod ships its own fixes.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"depends": [
 		"forge",
 		"wake-of-gods.stackexperience"

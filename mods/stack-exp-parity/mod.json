@@ -1,9 +1,9 @@
 {
 	"name": "Stack Experience Parity",
-	"description": "Brings stack experience for the HotA towns and the Cathedral, Courtyard, Forge and Pavilion mods in line with WoG: every creature gets the full WoG stat growth for its level, and typos and soon-to-be-removed bonus types are fixed. Special abilities are left as each mod made them. Each submod replaces its creatures' whole stack experience table, so turn it off when that creature mod ships its own update.",
+	"description": "Fills gaps in stack experience for the HotA towns and the Courtyard, Forge and Pavilion mods: stat growth rows a mod left out get WoG's values, and outright bugs (rank dips, typos, deprecated bonus names) are fixed. Rows each mod's author set are kept as they made them. Each submod replaces its creatures' whole stack experience table, so turn it off when that creature mod ships its own update.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.1.1",
+	"version": "1.2.0",
 	"depends": [
 		"wake-of-gods.stackexperience"
 	],
@@ -21,6 +21,12 @@
 		],
 		"1.1.1": [
 			"Cathedral: follows Cathedral 1.3.9's Templar Prayer stacking and its Templar and Paladin Fearful setting, so the submod no longer undoes those fixes"
+		],
+		"1.2.0": [
+			"Cathedral submod removed: Cathedral 1.3.9 ships its own stack experience fixes",
+			"Gaps and bugs only: speed curves the Courtyard, Factory, Forge and Pavilion authors set are restored; only missing rows are filled",
+			"Jabberwock speed dip at rank 6 fixed",
+			"Courtyard's Camera Obscura and Potion Cart get WoG war machine stack experience"
 		]
 	}
 }
