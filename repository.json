@@ -254,9 +254,9 @@
   },
   "vcmi-wiki": {
     "name": "VCMI Wiki",
-    "description": "Builds an offline Heroes III wiki of exactly the mods your active preset enables: creatures, heroes, towns, artifacts, spells and what each mod changes. Not a game mod; leave it disabled. Needs Python 3.10 or newer. To build, run build_wiki.py in this mod's folder (Mods\\vcmi-wiki in your VCMI data folder); the wiki opens when done and is kept in the VCMI Wiki folder beside Mods. Rebuild after changing mods.",
+    "description": "Builds an offline Heroes III wiki of exactly the mods your active preset enables: creatures, heroes, towns, artifacts, spells and what each mod changes. Not a game mod; leave it disabled. To build, run build_wiki.exe in this mod's folder (Mods\\vcmi-wiki in your VCMI data folder); the wiki opens when done and is kept in the VCMI Wiki folder beside Mods. Rebuild after changing mods.",
     "author": "Claude",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "modType": "Other",
     "compatibility": {
       "min": "1.8.0",
@@ -265,11 +265,14 @@
     "changelog": {
       "1.0.0": [
         "Initial release"
+      ],
+      "1.1.0": [
+        "Ships as build_wiki.exe; Python is no longer needed"
       ]
     },
     "contact": "https://github.com/ANTdentarg/VCMI-Mods",
     "download": "https://raw.githubusercontent.com/ANTdentarg/VCMI-Mods/main/downloads/vcmi-wiki.zip",
-    "size": 71,
+    "size": 8444,
     "keepDisabled": true
   }
 }
