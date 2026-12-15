@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heroes III Wiki</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/"><span class="h3t" data-f="big" data-s="1">Heroes III Wiki</span><small id="preset"></small></a>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <div class="tools">
+      <div class="search"><input id="q" type="search" placeholder="Search creatures, heroes, spells…" aria-label="Search the wiki" autocomplete="off"><div class="drop" id="drop" role="listbox" hidden></div></div>
+      <div class="players" id="players" role="group" aria-label="Border colour"></div>
+    </div>
+  </div>
+</header>
+<main id="view" tabindex="-1"></main>
+<footer class="foot" id="foot"></footer>
+<script src="fonts.js"></script>
+<script src="data.js"></script>
+<script src="wiki-core.js"></script>
+<script src="wiki-home.js"></script>
+<script src="wiki-lists.js"></script>
+<script src="wiki-pages.js"></script>
+<script src="wiki-mods.js"></script>
+<script>W.start()</script>
+</body>
+</html>
