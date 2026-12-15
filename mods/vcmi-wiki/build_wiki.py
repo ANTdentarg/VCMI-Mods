@@ -1,13 +1,15 @@
 """Build the local Heroes III wiki from a VCMI install, its data folder and the active mod preset.
 
-Keep this folder at ~/VCMI Wiki (on Windows %USERPROFILE%\\VCMI Wiki); the data folder is found on its own.
+Run from anywhere. Installed as a mod (data/Mods/vcmi-wiki), its site and settings go to data/VCMI Wiki instead,
+so launcher updates don't wipe them.
 Usage: python build_wiki.py [--data DIR] [--install DIR] [--preset NAME] [--out DIR] [--no-open]
 """
 import argparse, json, os, sys, webbrowser
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SAVED = HERE / 'wiki_settings.json'
+HOME = HERE.parents[1] / 'VCMI Wiki' if HERE.parent.name.lower() == 'mods' else HERE
+SAVED = HOME / 'wiki_settings.json'
 sys.path.insert(0, str(HERE))
 
 
@@ -28,7 +30,7 @@ def choose(label, options):
 
 
 def candidates_data(saved):
-    c = [saved, HERE.parent]
+    c = [saved, *HERE.parents[:2]]
     env = os.environ
     if env.get('LOCALAPPDATA'):
         c.append(Path(env['LOCALAPPDATA']) / 'vcmi')
@@ -67,13 +69,13 @@ def main():
     ap.add_argument('--data', help='VCMI data folder (holds config/ and Mods/)')
     ap.add_argument('--install', help='VCMI program folder (holds config/gameConfig.json)')
     ap.add_argument('--preset', help='mod preset to document (default: the active one)')
-    ap.add_argument('--out', help='where to write the site (default: site/ beside this script)')
+    ap.add_argument('--out', help='where to write the site (default: site/ in the wiki folder)')
     ap.add_argument('--no-open', action='store_true', help='do not open the wiki when done')
     a = ap.parse_args()
     saved = json.loads(SAVED.read_text()) if SAVED.is_file() else {}
     if a.data and not is_data(a.data):
         raise SystemExit(f'{a.data} is not a VCMI data folder (needs config/modSettings.json and Mods/).')
-    data = Path(a.data) if a.data else next((Path(p) for p in (saved.get('data'), HERE.parent) if is_data(p)), None)
+    data = Path(a.data) if a.data else next((Path(p) for p in (saved.get('data'), *HERE.parents[:2]) if is_data(p)), None)
     if not data:
         opts = candidates_data(saved.get('data'))
         if not opts:
@@ -87,9 +89,10 @@ def main():
         if not opts:
             raise SystemExit('VCMI program folder not found. Run with --install "<folder>".')
         install = choose('VCMI install matches this data folder', opts)
+    HOME.mkdir(parents=True, exist_ok=True)
     SAVED.write_text(json.dumps({'data': str(data), 'install': str(install)}, indent=1))
     from wikigen import build
-    page = build.run(data, install, Path(a.out) if a.out else HERE / 'site', a.preset)
+    page = build.run(data, install, Path(a.out) if a.out else HOME / 'site', a.preset)
     if not a.no_open:
         webbrowser.open(page.resolve().as_uri())
 

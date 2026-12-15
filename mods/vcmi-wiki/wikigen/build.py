@@ -4,6 +4,7 @@ from pathlib import Path
 from . import art, content, jsonv, model, mods, texts, ui
 
 STATIC = Path(__file__).resolve().parent.parent / 'web'
+SELF = 'vcmi-wiki'
 
 
 def _short(v):
@@ -34,6 +35,7 @@ def run(data_dir, install_dir, out_dir, preset=None, log=print):
     t0 = time.time()
     data_dir, install_dir, out_dir = Path(data_dir), Path(install_dir), Path(out_dir)
     found = mods.discover([install_dir / 'Mods', data_dir / 'Mods'])
+    found.pop(SELF, None)
     presets, active_name = mods.read_presets(data_dir / 'config' / 'modSettings.json')
     preset = preset or active_name
     if preset not in presets:

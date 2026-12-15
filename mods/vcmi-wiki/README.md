@@ -2,14 +2,11 @@
 
 A local, offline Heroes III wiki generated from a VCMI install, its data folder and a mod preset. It covers exactly the mods that preset enables and replaces the Creature Ledger.
 
-## Where it goes
+## Install
 
-Put this folder in your home folder as `VCMI Wiki`:
+Add this repository in the VCMI launcher and install VCMI Wiki like any other mod. It is not a game mod, so leave it disabled. Needs Python 3.10 or newer.
 
-- Windows: `%USERPROFILE%\VCMI Wiki` (for example `C:\Users\<you>\VCMI Wiki`)
-- Linux and macOS: `~/VCMI Wiki`
-
-Not inside VCMI's own data folder, where a launcher reset or reinstall can take it with it, and not in `Documents`, which Windows often syncs to OneDrive, along with the thousands of images in `site/`.
+Installed this way it lives in `Mods/vcmi-wiki` in the VCMI data folder. The launcher replaces that folder on every update, so the built site and saved settings go to `VCMI Wiki` beside `Mods` instead. Run from any other folder, it keeps them beside itself.
 
 ## Build
 
@@ -17,7 +14,7 @@ Not inside VCMI's own data folder, where a launcher reset or reinstall can take 
 python build_wiki.py
 ```
 
-The script finds the VCMI data folder (the one with `config/` and `Mods/`) in its standard place for your system, then the VCMI program folder; if there is more than one, it asks. Choices are remembered in `wiki_settings.json`. When it finishes, it opens `site/index.html`.
+The script finds the VCMI data folder (the one with `config/` and `Mods/`) in its standard place for your system, then the VCMI program folder; if there is more than one, it asks. Choices are remembered in `wiki_settings.json`. When it finishes, it opens `site/index.html`. The wiki leaves itself out of its own mod pages.
 
 Options:
 
@@ -38,4 +35,4 @@ Mods that VCMI itself would skip (a missing requirement or a conflict) are skipp
 
 ## Sharing
 
-The `site/` folder is self-contained: zip it and send it, and it opens in any browser with no internet. Friends with Python can instead download this folder from the repository, put it in the same place and build a wiki for their own setup.
+The `site/` folder is self-contained: zip it and send it, and it opens in any browser with no internet. Friends with Python can instead install it from the launcher and build a wiki for their own setup.
