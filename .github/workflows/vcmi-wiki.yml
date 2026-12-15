@@ -1,0 +1,51 @@
+name: Build VCMI Wiki
+
+on:
+  push:
+    branches: [main]
+    paths: ['mods/vcmi-wiki/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: vcmi-wiki
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install pyinstaller
+      - working-directory: mods/vcmi-wiki
+        run: pyinstaller --onefile --name build_wiki --add-data "web;web" --distpath ../../dist --workpath ../../work build_wiki.py
+      - name: Pack zip and update repository.json
+        shell: python
+        run: |
+          import json, os, zipfile
+          src = 'mods/vcmi-wiki'
+          files = {'mod.json': f'{src}/mod.json', 'README.md': f'{src}/README.md', 'build_wiki.exe': 'dist/build_wiki.exe'}
+          with zipfile.ZipFile('downloads/vcmi-wiki.zip', 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+              for name, path in files.items():
+                  z.write(path, f'vcmi-wiki/{name}')
+          mod = json.load(open(f'{src}/mod.json', encoding='utf-8'))
+          repo = json.load(open('repository.json', encoding='utf-8'))
+          keys = ('name', 'description', 'author', 'version', 'modType', 'keepDisabled', 'compatibility', 'changelog')
+          repo['vcmi-wiki'].update({k: mod[k] for k in keys if k in mod})
+          repo['vcmi-wiki']['size'] = round(os.path.getsize('downloads/vcmi-wiki.zip') / 1024)
+          with open('repository.json', 'w', encoding='utf-8', newline='\n') as f:
+              f.write(json.dumps(repo, indent=2, ensure_ascii=False) + '\n')
+      - name: Commit
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads/vcmi-wiki.zip repository.json
+          git diff --cached --quiet && exit 0
+          git commit -m "VCMI Wiki: build exe and zip"
+          git pull --rebase origin main
+          git push origin HEAD:main

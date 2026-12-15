@@ -2,12 +2,14 @@
 
 Run from anywhere. Installed as a mod (data/Mods/vcmi-wiki), its site and settings go to data/VCMI Wiki instead,
 so launcher updates don't wipe them.
+Also ships as build_wiki.exe, which waits for Enter after an error so double-clicking shows it.
 Usage: python build_wiki.py [--data DIR] [--install DIR] [--preset NAME] [--out DIR] [--no-open]
 """
-import argparse, json, os, sys, webbrowser
+import argparse, json, os, sys, traceback, webbrowser
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+FROZEN = getattr(sys, 'frozen', False)
+HERE = Path(sys.executable if FROZEN else __file__).resolve().parent
 HOME = HERE.parents[1] / 'VCMI Wiki' if HERE.parent.name.lower() == 'mods' else HERE
 SAVED = HOME / 'wiki_settings.json'
 sys.path.insert(0, str(HERE))
@@ -98,4 +100,11 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except (Exception, SystemExit) as e:
+        if not FROZEN or isinstance(e, SystemExit) and e.code in (None, 0):
+            raise
+        print(e.code if isinstance(e, SystemExit) else traceback.format_exc())
+        input('Press Enter to close.')
+        sys.exit(1)

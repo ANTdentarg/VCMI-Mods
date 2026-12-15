@@ -4,15 +4,19 @@ A local, offline Heroes III wiki generated from a VCMI install, its data folder 
 
 ## Install
 
-Add this repository in the VCMI launcher and install VCMI Wiki like any other mod. It is not a game mod, so leave it disabled. Needs Python 3.10 or newer.
+Add this repository in the VCMI launcher and install VCMI Wiki like any other mod. It is not a game mod, so leave it disabled. The launcher copy is a single `build_wiki.exe`; no Python needed.
 
 Installed this way it lives in `Mods/vcmi-wiki` in the VCMI data folder. The launcher replaces that folder on every update, so the built site and saved settings go to `VCMI Wiki` beside `Mods` instead. Run from any other folder, it keeps them beside itself.
 
 ## Build
 
+Double-click `build_wiki.exe`, or from source:
+
 ```
 python build_wiki.py
 ```
+
+The source needs Python 3.10 or newer. GitHub builds the exe and the launcher zip from it on every change.
 
 The script finds the VCMI data folder (the one with `config/` and `Mods/`) in its standard place for your system, then the VCMI program folder; if there is more than one, it asks. Choices are remembered in `wiki_settings.json`. When it finishes, it opens `site/index.html`. The wiki leaves itself out of its own mod pages.
 

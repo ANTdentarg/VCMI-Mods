@@ -1,9 +1,9 @@
 """Generate the wiki for one preset: load its mods in VCMI's order, export art, write the site."""
-import json, shutil, time
+import json, shutil, sys, time
 from pathlib import Path
 from . import art, content, jsonv, model, mods, texts, ui
 
-STATIC = Path(__file__).resolve().parent.parent / 'web'
+STATIC = Path(getattr(sys, '_MEIPASS', Path(__file__).resolve().parent.parent)) / 'web'
 SELF = 'vcmi-wiki'
 
 
