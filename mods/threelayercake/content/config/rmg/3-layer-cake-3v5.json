@@ -268,7 +268,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -367,7 +368,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -466,7 +468,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -565,7 +568,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -664,7 +668,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -712,7 +717,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -811,7 +817,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -910,7 +917,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -963,7 +971,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1067,7 +1076,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1172,7 +1182,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1276,7 +1287,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1380,7 +1392,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1485,7 +1498,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1589,7 +1603,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1693,7 +1708,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1790,7 +1806,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -1844,7 +1861,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -1898,7 +1916,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -1952,7 +1971,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2006,7 +2026,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2067,7 +2088,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -2164,7 +2186,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2218,7 +2241,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2272,7 +2296,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2326,7 +2351,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2380,7 +2406,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2434,7 +2461,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2488,7 +2516,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2542,7 +2571,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2596,7 +2626,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2650,7 +2681,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2704,7 +2736,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -2758,7 +2791,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 65
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -3043,7 +3077,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3142,7 +3177,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3241,7 +3277,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3340,7 +3377,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3439,7 +3477,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3538,7 +3577,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3637,7 +3677,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3736,7 +3777,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3835,7 +3877,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -3934,7 +3977,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 90
 				},
 				"townHints" : [
 					{
@@ -4038,7 +4082,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4142,7 +4187,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4247,7 +4293,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4351,7 +4398,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4456,7 +4504,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4560,7 +4609,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4665,7 +4715,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4769,7 +4820,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4874,7 +4926,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4978,7 +5031,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5082,7 +5136,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5179,7 +5234,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -5240,7 +5296,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5337,7 +5394,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -5398,7 +5456,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5495,7 +5554,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -5556,7 +5616,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5653,7 +5714,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -5714,7 +5776,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5811,7 +5874,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6251,7 +6315,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6308,7 +6373,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6365,7 +6431,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6422,7 +6489,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6479,7 +6547,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6536,7 +6605,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6593,7 +6663,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6647,7 +6718,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6704,7 +6776,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6758,7 +6831,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6815,7 +6889,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6869,7 +6944,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6926,7 +7002,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6983,7 +7060,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7037,7 +7115,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7094,7 +7173,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7148,7 +7228,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7205,7 +7286,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7259,7 +7341,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7316,7 +7399,8 @@
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7370,7 +7454,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7427,7 +7512,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"allowedTowns" : [
 					"neutral"
@@ -7487,7 +7573,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"allowedTowns" : [
 					"neutral"
@@ -7544,7 +7631,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7601,7 +7689,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"allowedTowns" : [
 					"neutral"
@@ -7658,7 +7747,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7712,7 +7802,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -7769,7 +7860,8 @@
 				],
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"allowedTowns" : [
 					"neutral"
@@ -7838,7 +7930,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -7917,7 +8010,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -7997,7 +8091,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8076,7 +8171,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8155,7 +8251,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8234,7 +8331,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8314,7 +8412,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8393,7 +8492,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8472,7 +8572,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8552,7 +8653,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8631,7 +8733,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -8711,7 +8814,8 @@
 				"matchTerrainToTown" : false,
 				"monsterJoining" : {
 					"character" : "hostile",
-					"joinOnlyForMoney" : true
+					"joinOnlyForMoney" : true,
+					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"commonObjects" : [

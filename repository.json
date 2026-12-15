@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.19.3",
+    "version": "1.20.0",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -188,6 +188,9 @@
       ],
       "1.19.3": [
         "Reverted to the 1.18.6 template settings; the 1.19.x ring-1 and guard changes are set aside for now"
+      ],
+      "1.20.0": [
+        "Partial joining is back in every gold-only zone, on a kinder curve: ring 1 90%, neutral castles 80%, outer 30k zones 75%, outer 35k zones 65%, layer 2 link zones 55%, the rest of layer 2 and the dragon junctions 50%. Start and satellite zones still let whole stacks join for free. Needs a VCMI dev build from 11 December 2026 or later (fix for issue 8398)"
       ]
     },
     "softDepends": [
