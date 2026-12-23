@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.20.0",
+  "version": "1.21.0",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -190,6 +190,12 @@
     ],
     "1.20.0": [
       "Partial joining is back in every gold-only zone, on a kinder curve: ring 1 90%, neutral castles 80%, outer 30k zones 75%, outer 35k zones 65%, layer 2 link zones 55%, the rest of layer 2 and the dragon junctions 50%. Start and satellite zones still let whole stacks join for free. Needs a VCMI dev build from 11 December 2026 or later (fix for issue 8398)"
+    ],
+    "1.21.0": [
+      "Start areas: the start zone now has one wood, ore, gems, crystal and gold mine, and the satellite has one sulfur and one mercury mine (its extra wood or ore mine is gone)",
+      "Layers 1 and 3: every neutral castle zone with a single castle gets a gold mine",
+      "Start areas: monsters are Hostile, so nothing joins a hero without Diplomacy and free joins are less common with it; whole stacks still join",
+      "Start areas: HotA warehouses no longer appear there"
     ]
   },
   "templates": [

@@ -19,7 +19,10 @@
 				"matchTerrainToTown" : true,
 				"mines" : {
 					"wood" : 1,
-					"ore" : 1
+					"ore" : 1,
+					"gems" : 1,
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"treasure" : [
 					{
@@ -45,7 +48,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -60,7 +64,7 @@
 					}
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"2" : {
@@ -77,7 +81,7 @@
 				"treasureLikeZone" : 1,
 				"customObjectsLikeZone" : 1,
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"3" : {
@@ -94,7 +98,7 @@
 				"treasureLikeZone" : 1,
 				"customObjectsLikeZone" : 1,
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"4" : {
@@ -112,7 +116,10 @@
 				],
 				"mines" : {
 					"wood" : 1,
-					"ore" : 1
+					"ore" : 1,
+					"gems" : 1,
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"treasure" : [
 					{
@@ -138,7 +145,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -153,7 +161,7 @@
 					}
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"5" : {
@@ -173,7 +181,7 @@
 				"treasureLikeZone" : 4,
 				"customObjectsLikeZone" : 4,
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"6" : {
@@ -193,7 +201,7 @@
 				"treasureLikeZone" : 4,
 				"customObjectsLikeZone" : 4,
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"7" : {
@@ -213,7 +221,7 @@
 				"treasureLikeZone" : 4,
 				"customObjectsLikeZone" : 4,
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"8" : {
@@ -233,7 +241,7 @@
 				"treasureLikeZone" : 4,
 				"customObjectsLikeZone" : 4,
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"9" : {
@@ -1072,7 +1080,8 @@
 				],
 				"mines" : {
 					"crystal" : 1,
-					"sulfur" : 1
+					"sulfur" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -1283,7 +1292,8 @@
 				],
 				"mines" : {
 					"mercury" : 1,
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -1388,7 +1398,8 @@
 				],
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -1599,7 +1610,8 @@
 				],
 				"mines" : {
 					"crystal" : 1,
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -1704,7 +1716,8 @@
 				],
 				"mines" : {
 					"gems" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -2084,7 +2097,8 @@
 				],
 				"mines" : {
 					"sulfur" : 1,
-					"crystal" : 1
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -2872,7 +2886,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -2887,10 +2902,11 @@
 					}
 				},
 				"mines" : {
-					"wood" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"44" : {
@@ -2948,7 +2964,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -2963,10 +2980,11 @@
 					}
 				},
 				"mines" : {
-					"ore" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"45" : {
@@ -3024,7 +3042,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -3039,10 +3058,11 @@
 					}
 				},
 				"mines" : {
-					"wood" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"46" : {
@@ -4183,7 +4203,8 @@
 				],
 				"mines" : {
 					"crystal" : 1,
-					"sulfur" : 1
+					"sulfur" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -4394,7 +4415,8 @@
 				],
 				"mines" : {
 					"mercury" : 1,
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -4605,7 +4627,8 @@
 				],
 				"mines" : {
 					"crystal" : 1,
-					"sulfur" : 1
+					"sulfur" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -4816,7 +4839,8 @@
 				],
 				"mines" : {
 					"gems" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -5027,7 +5051,8 @@
 				],
 				"mines" : {
 					"crystal" : 1,
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -5132,7 +5157,8 @@
 				],
 				"mines" : {
 					"gems" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -5292,7 +5318,8 @@
 				],
 				"mines" : {
 					"sulfur" : 1,
-					"crystal" : 1
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -5452,7 +5479,8 @@
 				],
 				"mines" : {
 					"sulfur" : 1,
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -5612,7 +5640,8 @@
 				],
 				"mines" : {
 					"mercury" : 1,
-					"sulfur" : 1
+					"sulfur" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -5772,7 +5801,8 @@
 				],
 				"mines" : {
 					"mercury" : 1,
-					"crystal" : 1
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"monsterJoining" : {
 					"character" : "hostile",
@@ -5955,7 +5985,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -5970,10 +6001,11 @@
 					}
 				},
 				"mines" : {
-					"ore" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"77" : {
@@ -6031,7 +6063,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -6046,10 +6079,11 @@
 					}
 				},
 				"mines" : {
-					"wood" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"78" : {
@@ -6107,7 +6141,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -6122,10 +6157,11 @@
 					}
 				},
 				"mines" : {
-					"ore" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"79" : {
@@ -6183,7 +6219,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -6198,10 +6235,11 @@
 					}
 				},
 				"mines" : {
-					"wood" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"80" : {
@@ -6259,7 +6297,8 @@
 					"bannedObjects" : {
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
-						"core:randomArtifactRelic" : true
+						"core:randomArtifactRelic" : true,
+						"hota.mapobjects:warehouses" : true
 					},
 					"requiredObjects" : {
 						"randomDwellingLvl" : {
@@ -6274,10 +6313,11 @@
 					}
 				},
 				"mines" : {
-					"ore" : 1
+					"sulfur" : 1,
+					"mercury" : 1
 				},
 				"monsterJoining" : {
-					"character" : "aggressive"
+					"character" : "hostile"
 				}
 			},
 			"81" : {
