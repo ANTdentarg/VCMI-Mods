@@ -1,16 +1,20 @@
 {
-	"name" : "HotA Parity for Added Towns",
-	"description" : "Brings the Cathedral, Courtyard, Forge and Pavilion town mods in line with Horn of the Abyss: their heroes use Interference instead of the disabled Resistance skill, and their creature specialists scale like HotA heroes (10% per step for level 1 creatures, 20% for levels 2 to 6, 30% for the Ballista). Each part loads only when its town and the matching HotA option are enabled.",
-	"modType" : "Mechanics",
-	"author" : "Claude",
-	"version" : "1.0.0",
-	"compatibility" : {
-		"min" : "1.8.0",
-		"max" : "1.8.99"
+	"name": "HotA Parity for Added Towns",
+	"description": "Brings the Courtyard and Forge town mods in line with Horn of the Abyss: their creature specialists scale like HotA heroes (10% per step for level 1 creatures, 20% for levels 2 to 6). With HotA's Interference on, Cathedral, Courtyard, Forge and Pavilion heroes use it instead of Resistance. Cathedral and Pavilion specialists are covered by those mods' own HotA balance submods. Each part loads only when its town and the matching HotA option are enabled.",
+	"modType": "Mechanics",
+	"author": "Claude",
+	"version": "1.1.0",
+	"compatibility": {
+		"min": "1.8.0",
+		"max": "1.8.99"
 	},
-	"changelog" : {
-		"1.0.0" : [
+	"changelog": {
+		"1.0.0": [
 			"Initial release: Interference and HotA creature-specialty scaling for Cathedral, Courtyard, Forge and Pavilion heroes"
+		],
+		"1.1.0": [
+			"Cathedral and Pavilion specialties removed: both mods ship the same values in their own HotA Game Balance submods (Cathedral's is off by default)",
+			"Forge: Vee removed, since Forge 2.7.0 handles him; Tyrrel's text uses the new Cannoneer and Bombardier names"
 		]
 	}
 }

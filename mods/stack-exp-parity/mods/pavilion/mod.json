@@ -1,14 +1,11 @@
 {
 	"name": "Pavilion",
-	"description": "Gives Pavilion's Emergency Tent stack experience. Turn off if the Pavilion mod ships its own fixes.",
+	"description": "Stack experience for Pavilion's Dunes neutrals. Turn off if the Pavilion mod ships its own.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.2.0",
+	"version": "1.3.0",
 	"depends": [
 		"new-pavilion",
 		"wake-of-gods.stackexperience"
-	],
-	"creatures": [
-		"config/creatures.json"
 	]
 }

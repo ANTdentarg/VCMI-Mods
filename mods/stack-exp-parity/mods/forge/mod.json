@@ -1,9 +1,9 @@
 {
 	"name": "Forge",
-	"description": "Fills missing stack experience rows for Forge creatures, the Alien and the Supply Cart. Turn off if the Forge mod ships its own fixes.",
+	"description": "Adds the attack, defense, damage, health and speed growth Forge creatures and the Alien are missing; Forge's own rows are kept. Turn off if the Forge mod ships its own stat growth, or it will count twice.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.2.0",
+	"version": "1.3.0",
 	"depends": [
 		"forge",
 		"wake-of-gods.stackexperience"

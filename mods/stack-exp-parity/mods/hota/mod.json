@@ -1,9 +1,9 @@
 {
 	"name": "HotA",
-	"description": "Fills missing stack experience rows for Cove, Factory and Bulwark creatures and fixes the Stormbird damage typo. Turn off if HotA ships its own fixes.",
+	"description": "Adds missing stat growth for Factory and Bulwark creatures and fixes the Stormbird damage typo. Turn off if HotA ships its own fixes, or the growth will count twice.",
 	"modType": "Mechanics",
 	"author": "Claude",
-	"version": "1.2.0",
+	"version": "1.3.0",
 	"depends": [
 		"hota",
 		"wake-of-gods.stackexperience"
