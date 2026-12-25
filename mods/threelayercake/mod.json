@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.23.0",
+  "version": "1.23.1",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -205,6 +205,10 @@
     "1.23.0": [
       "Each player, human or computer, can have at most 4 heroes on the map (was 8), partly to shorten computer turns; heroes garrisoned in towns don't count",
       "Fly, Dimension Door, Summon Boat and Water Walk are banned, along with Angel Wings, Tome of Air Magic and Spellbinder's Hat. Town Portal is still allowed"
+    ],
+    "1.23.1": [
+      "Layers 1 and 3: dwellings outside start areas are fully natural again, priced and picked by VCMI's own rules (creature AI value and how many zones that faction has). The per-level weights from 1.18.3-1.18.6 gave about twice the intended dwellings in VCMI 1.8. Start areas keep one of each level, and layer 2 is unchanged",
+      "Guards on zone borders now follow the same joining rule as everything else: gold only, half the stack"
     ]
   },
   "templates": [
