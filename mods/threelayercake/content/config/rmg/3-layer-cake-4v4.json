@@ -6,9 +6,23 @@
 		"maxSize" : "324x324x3",
 		"players" : "8",
 		"humans" : "4",
+		"bannedSpells" : [
+			"fly",
+			"dimensionDoor",
+			"summonBoat",
+			"waterWalk"
+		],
+		"bannedArtifacts" : [
+			"angelWings",
+			"tomeOfAirMagic",
+			"spellbindersHat"
+		],
 		"settings" : {
 			"creatures" : {
 				"allowRandomSpecialWeeks" : false
+			},
+			"heroes" : {
+				"perPlayerOnMapCap" : 4
 			}
 		},
 		"monsterJoining" : {
