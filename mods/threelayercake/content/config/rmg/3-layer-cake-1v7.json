@@ -6,6 +6,23 @@
 		"maxSize" : "324x324x3",
 		"players" : "8",
 		"humans" : "1",
+		"settings" : {
+			"creatures" : {
+				"allowRandomSpecialWeeks" : false
+			}
+		},
+		"monsterJoining" : {
+			"character" : "hostile",
+			"joiningPercentage" : 50,
+			"joinOnlyForMoney" : true
+		},
+		"customObjects" : {
+			"bannedObjects" : {
+				"core:shrineOfMagicLevel1" : {
+					"hota.mapobjects:shrineOfMagicMystery" : true
+				}
+			}
+		},
 		"zones" : {
 			"1" : {
 				"type" : "playerStart",
@@ -46,6 +63,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -62,9 +80,6 @@
 							"objectLvl7" : 1
 						}
 					}
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"2" : {
@@ -109,6 +124,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -125,9 +141,6 @@
 							"objectLvl7" : 1
 						}
 					}
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"3" : {
@@ -145,10 +158,7 @@
 				],
 				"minesLikeZone" : 2,
 				"treasureLikeZone" : 2,
-				"customObjectsLikeZone" : 2,
-				"monsterJoining" : {
-					"character" : "hostile"
-				}
+				"customObjectsLikeZone" : 2
 			},
 			"4" : {
 				"type" : "cpuStart",
@@ -165,10 +175,7 @@
 				],
 				"minesLikeZone" : 2,
 				"treasureLikeZone" : 2,
-				"customObjectsLikeZone" : 2,
-				"monsterJoining" : {
-					"character" : "hostile"
-				}
+				"customObjectsLikeZone" : 2
 			},
 			"5" : {
 				"type" : "cpuStart",
@@ -185,10 +192,7 @@
 				],
 				"minesLikeZone" : 2,
 				"treasureLikeZone" : 2,
-				"customObjectsLikeZone" : 2,
-				"monsterJoining" : {
-					"character" : "hostile"
-				}
+				"customObjectsLikeZone" : 2
 			},
 			"6" : {
 				"type" : "cpuStart",
@@ -205,10 +209,7 @@
 				],
 				"minesLikeZone" : 2,
 				"treasureLikeZone" : 2,
-				"customObjectsLikeZone" : 2,
-				"monsterJoining" : {
-					"character" : "hostile"
-				}
+				"customObjectsLikeZone" : 2
 			},
 			"7" : {
 				"type" : "cpuStart",
@@ -225,10 +226,7 @@
 				],
 				"minesLikeZone" : 2,
 				"treasureLikeZone" : 2,
-				"customObjectsLikeZone" : 2,
-				"monsterJoining" : {
-					"character" : "hostile"
-				}
+				"customObjectsLikeZone" : 2
 			},
 			"8" : {
 				"type" : "cpuStart",
@@ -245,10 +243,7 @@
 				],
 				"minesLikeZone" : 2,
 				"treasureLikeZone" : 2,
-				"customObjectsLikeZone" : 2,
-				"monsterJoining" : {
-					"character" : "hostile"
-				}
+				"customObjectsLikeZone" : 2
 			},
 			"9" : {
 				"type" : "treasure",
@@ -280,17 +275,15 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 1
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -380,17 +373,15 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 1
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -480,12 +471,10 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"bannedCategories" : [
 						"dwelling"
 					],
@@ -529,12 +518,10 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"bannedCategories" : [
 						"dwelling"
 					],
@@ -578,12 +565,10 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"bannedCategories" : [
 						"dwelling"
 					],
@@ -627,12 +612,10 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"bannedCategories" : [
 						"dwelling"
 					],
@@ -676,12 +659,10 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"bannedCategories" : [
 						"dwelling"
 					],
@@ -725,12 +706,10 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"bannedCategories" : [
 						"dwelling"
 					],
@@ -778,11 +757,6 @@
 				"mines" : {
 					"gold" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -885,11 +859,6 @@
 					"sulfur" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -990,11 +959,6 @@
 				"mines" : {
 					"gold" : 1,
 					"crystal" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1097,11 +1061,6 @@
 					"gems" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -1202,11 +1161,6 @@
 				"mines" : {
 					"gold" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1309,11 +1263,6 @@
 					"sulfur" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -1414,11 +1363,6 @@
 				"mines" : {
 					"gold" : 1,
 					"crystal" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1521,11 +1465,6 @@
 					"mercury" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -1627,11 +1566,6 @@
 					"sulfur" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -1725,11 +1659,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -1787,11 +1716,6 @@
 					"sulfur" : 1,
 					"crystal" : 1,
 					"gold" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -1886,11 +1810,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -1948,11 +1867,6 @@
 					"sulfur" : 1,
 					"gems" : 1,
 					"gold" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -2047,11 +1961,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2109,11 +2018,6 @@
 					"mercury" : 1,
 					"sulfur" : 1,
 					"gold" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -2208,11 +2112,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 75
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2263,11 +2162,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2318,11 +2212,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2373,11 +2262,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2428,11 +2312,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2483,11 +2362,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2538,11 +2412,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2593,11 +2462,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2648,11 +2512,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2703,11 +2562,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2758,11 +2612,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2813,11 +2662,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2868,11 +2712,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2923,11 +2762,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -2978,11 +2812,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -3059,6 +2888,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -3079,9 +2909,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"48" : {
@@ -3119,17 +2946,15 @@
 					"gold" : 2,
 					"mercury" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 2
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -3216,11 +3041,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -3279,17 +3099,15 @@
 					"gold" : 2,
 					"crystal" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 3
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -3376,11 +3194,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -3439,17 +3252,15 @@
 					"gold" : 2,
 					"gems" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 4
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -3536,11 +3347,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -3599,17 +3405,15 @@
 					"gold" : 2,
 					"mercury" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 5
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -3696,11 +3500,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -3759,17 +3558,15 @@
 					"gold" : 2,
 					"sulfur" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 6
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -3856,11 +3653,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -3919,17 +3711,15 @@
 					"gold" : 2,
 					"crystal" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 7
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -4016,11 +3806,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -4079,17 +3864,15 @@
 					"gold" : 2,
 					"gems" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 90
-				},
 				"townHints" : [
 					{
 						"likeZone" : 8
 					}
 				],
 				"customObjects" : {
+					"bannedObjects" : {
+						"core:freelancersGuild" : true
+					},
 					"commonObjects" : [
 						{
 							"type" : "randomArtifactMajor",
@@ -4176,11 +3959,6 @@
 						"density" : 2
 					}
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 65
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -4238,11 +4016,6 @@
 				"mines" : {
 					"gold" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4345,11 +4118,6 @@
 					"sulfur" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -4450,11 +4218,6 @@
 				"mines" : {
 					"gold" : 1,
 					"crystal" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4557,11 +4320,6 @@
 					"gems" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -4662,11 +4420,6 @@
 				"mines" : {
 					"gold" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4769,11 +4522,6 @@
 					"sulfur" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -4874,11 +4622,6 @@
 				"mines" : {
 					"gold" : 1,
 					"crystal" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -4981,11 +4724,6 @@
 					"gold" : 1,
 					"gems" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -5086,11 +4824,6 @@
 					"crystal" : 1,
 					"mercury" : 1,
 					"gold" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5193,11 +4926,6 @@
 					"gold" : 1,
 					"sulfur" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -5299,11 +5027,6 @@
 					"gems" : 1,
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -5404,11 +5127,6 @@
 				"mines" : {
 					"gold" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 80
 				},
 				"customObjects" : {
 					"commonObjects" : [
@@ -5529,6 +5247,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -5549,9 +5268,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"75" : {
@@ -5607,6 +5323,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -5627,9 +5344,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"76" : {
@@ -5685,6 +5399,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -5705,9 +5420,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"77" : {
@@ -5763,6 +5475,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -5783,9 +5496,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"78" : {
@@ -5841,6 +5551,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -5861,9 +5572,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"79" : {
@@ -5919,6 +5627,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -5939,9 +5648,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"80" : {
@@ -5997,6 +5703,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:freelancersGuild" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -6017,9 +5724,6 @@
 				"mines" : {
 					"sulfur" : 1,
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile"
 				}
 			},
 			"81" : {
@@ -6054,11 +5758,6 @@
 				],
 				"mines" : {
 					"wood" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6113,11 +5812,6 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6170,11 +5864,6 @@
 				],
 				"mines" : {
 					"ore" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6229,11 +5918,6 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6284,11 +5968,6 @@
 				"terrainTypes" : [
 					"core:subterra"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6339,11 +6018,6 @@
 				"terrainTypes" : [
 					"core:subterra"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6396,11 +6070,6 @@
 				],
 				"mines" : {
 					"sulfur" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6455,11 +6124,6 @@
 				"mines" : {
 					"gems" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6510,11 +6174,6 @@
 				"terrainTypes" : [
 					"core:subterra"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6568,11 +6227,6 @@
 				"mines" : {
 					"crystal" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 55
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6623,11 +6277,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6678,11 +6327,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6735,11 +6379,6 @@
 				],
 				"mines" : {
 					"mercury" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6794,11 +6433,6 @@
 				"mines" : {
 					"mercury" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6851,11 +6485,6 @@
 				],
 				"mines" : {
 					"gems" : 1
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
 				},
 				"customObjects" : {
 					"bannedCategories" : [
@@ -6910,11 +6539,6 @@
 				"mines" : {
 					"sulfur" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -6965,11 +6589,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7022,11 +6641,6 @@
 				],
 				"mines" : {
 					"gold" : 2
-				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
 				},
 				"allowedTowns" : [
 					"neutral"
@@ -7084,11 +6698,6 @@
 				"mines" : {
 					"gold" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7142,11 +6751,6 @@
 				"mines" : {
 					"crystal" : 1
 				},
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7197,11 +6801,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7255,11 +6854,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"allowedTowns" : [
 					"neutral"
 				],
@@ -7313,11 +6907,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7371,11 +6960,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"allowedTowns" : [
 					"neutral"
 				],
@@ -7429,11 +7013,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7487,11 +7066,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"allowedTowns" : [
 					"neutral"
 				],
@@ -7545,11 +7119,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7600,11 +7169,6 @@
 				"terrainTypes" : [
 					"core:lava"
 				],
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"bannedCategories" : [
 						"dwelling"
@@ -7667,11 +7231,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -7747,11 +7306,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -7828,11 +7382,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -7908,11 +7457,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -7988,11 +7532,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -8068,11 +7607,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -8148,11 +7682,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -8229,11 +7758,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -8309,11 +7833,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -8389,11 +7908,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -8470,11 +7984,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{
@@ -8551,11 +8060,6 @@
 					"core:subterra"
 				],
 				"matchTerrainToTown" : false,
-				"monsterJoining" : {
-					"character" : "hostile",
-					"joinOnlyForMoney" : true,
-					"joiningPercentage" : 50
-				},
 				"customObjects" : {
 					"commonObjects" : [
 						{

@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.21.0",
+    "version": "1.22.0",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -197,6 +197,11 @@
         "Layers 1 and 3: every neutral castle zone with a single castle gets a gold mine",
         "Start areas: monsters are Hostile, so nothing joins a hero without Diplomacy and free joins are less common with it; whole stacks still join",
         "Start areas: HotA warehouses no longer appear there"
+      ],
+      "1.22.0": [
+        "Joining now follows the HotA templates on every layer, start areas included: Hostile, gold only, half the stack joins for the full price. Replaces the 50-90% curve and free joining in start areas",
+        "No Freelancer's Guild in start areas and ring-1 zones",
+        "No random special weeks and no Shrine of Magic Mystery, like most HotA templates"
       ]
     },
     "softDepends": [
