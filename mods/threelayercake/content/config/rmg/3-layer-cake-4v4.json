@@ -49,14 +49,17 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"mines" : {
 					"wood" : 1,
 					"ore" : 1,
 					"gems" : 1,
 					"crystal" : 1,
-					"gold" : 1
+					"gold" : 2
 				},
 				"treasure" : [
 					{
@@ -89,9 +92,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 2,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -113,7 +119,10 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"minesLikeZone" : 1,
 				"treasureLikeZone" : 1,
@@ -128,7 +137,10 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"minesLikeZone" : 1,
 				"treasureLikeZone" : 1,
@@ -143,7 +155,10 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"minesLikeZone" : 1,
 				"treasureLikeZone" : 1,
@@ -158,7 +173,10 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"stronghold"
@@ -168,7 +186,7 @@
 					"ore" : 1,
 					"gems" : 1,
 					"crystal" : 1,
-					"gold" : 1
+					"gold" : 2
 				},
 				"treasure" : [
 					{
@@ -201,9 +219,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 2,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -225,7 +246,10 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"dungeon"
@@ -243,7 +267,10 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"necropolis"
@@ -261,7 +288,10 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"conflux"
@@ -307,7 +337,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -316,7 +347,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"10" : {
@@ -356,7 +390,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -365,7 +400,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"11" : {
@@ -405,7 +443,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -414,7 +453,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"12" : {
@@ -454,7 +496,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -463,7 +506,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"13" : {
@@ -503,7 +549,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -512,7 +559,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"14" : {
@@ -552,7 +602,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -561,7 +612,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"15" : {
@@ -601,7 +655,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -610,7 +665,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"16" : {
@@ -650,7 +708,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -659,7 +718,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"17" : {
@@ -711,7 +773,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"18" : {
@@ -763,7 +831,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"19" : {
@@ -815,7 +889,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"20" : {
@@ -867,7 +947,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"21" : {
@@ -919,7 +1005,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"22" : {
@@ -971,7 +1063,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"23" : {
@@ -1023,7 +1121,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"24" : {
@@ -1075,7 +1179,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"25" : {
@@ -1127,7 +1237,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"26" : {
@@ -1177,7 +1293,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"27" : {
@@ -1229,7 +1351,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"28" : {
@@ -1279,7 +1407,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"29" : {
@@ -1331,7 +1465,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"30" : {
@@ -1381,7 +1521,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"31" : {
@@ -1433,7 +1579,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"32" : {
@@ -1483,7 +1635,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"33" : {
@@ -1533,7 +1691,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"34" : {
@@ -1583,7 +1747,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"35" : {
@@ -1633,7 +1803,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"36" : {
@@ -1683,7 +1859,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"37" : {
@@ -1733,7 +1915,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"38" : {
@@ -1783,7 +1971,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"39" : {
@@ -1833,7 +2027,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"40" : {
@@ -1883,7 +2083,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"41" : {
@@ -1891,7 +2097,10 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -1949,9 +2158,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -1965,7 +2177,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"42" : {
@@ -1973,7 +2186,10 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -2031,9 +2247,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -2047,7 +2266,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"43" : {
@@ -2055,7 +2275,10 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -2113,9 +2336,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -2129,7 +2355,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"44" : {
@@ -2137,7 +2364,10 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -2195,9 +2425,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -2211,7 +2444,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"45" : {
@@ -2251,7 +2485,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2260,7 +2495,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"46" : {
@@ -2300,7 +2538,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2309,7 +2548,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"47" : {
@@ -2349,7 +2591,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2358,7 +2601,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"48" : {
@@ -2398,7 +2644,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2407,7 +2654,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"49" : {
@@ -2447,7 +2697,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2456,7 +2707,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"50" : {
@@ -2496,7 +2750,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2505,7 +2760,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"51" : {
@@ -2545,7 +2803,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2554,7 +2813,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"52" : {
@@ -2594,7 +2856,8 @@
 				],
 				"customObjects" : {
 					"bannedObjects" : {
-						"core:freelancersGuild" : true
+						"core:freelancersGuild" : true,
+						"hota.mapobjects:townGate" : true
 					},
 					"commonObjects" : [
 						{
@@ -2603,7 +2866,10 @@
 								"zoneLimit" : 4
 							}
 						}
-					]
+					],
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"53" : {
@@ -2655,7 +2921,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"54" : {
@@ -2707,7 +2979,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"55" : {
@@ -2759,7 +3037,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"56" : {
@@ -2811,7 +3095,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"57" : {
@@ -2863,7 +3153,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"58" : {
@@ -2915,7 +3211,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"59" : {
@@ -2967,7 +3269,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"60" : {
@@ -3019,7 +3327,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"61" : {
@@ -3071,7 +3385,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"62" : {
@@ -3121,7 +3441,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"63" : {
@@ -3173,7 +3499,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"64" : {
@@ -3223,7 +3555,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"65" : {
@@ -3275,7 +3613,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"66" : {
@@ -3325,7 +3669,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"67" : {
@@ -3377,7 +3727,13 @@
 								"zoneLimit" : 2
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"68" : {
@@ -3427,7 +3783,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"69" : {
@@ -3477,7 +3839,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"70" : {
@@ -3527,7 +3895,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"71" : {
@@ -3577,7 +3951,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"72" : {
@@ -3627,7 +4007,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"73" : {
@@ -3677,7 +4063,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"74" : {
@@ -3727,7 +4119,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"75" : {
@@ -3777,7 +4175,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"76" : {
@@ -3827,7 +4231,13 @@
 					],
 					"requiredObjects" : {
 						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
+				},
+				"mines" : {
+					"gold" : 1
 				}
 			},
 			"77" : {
@@ -3835,7 +4245,10 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3893,9 +4306,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -3909,7 +4325,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"78" : {
@@ -3917,7 +4334,10 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3975,9 +4395,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -3991,7 +4414,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"79" : {
@@ -3999,7 +4423,10 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -4057,9 +4484,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -4073,7 +4503,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"80" : {
@@ -4081,7 +4512,10 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
+				"monsterJoining" : {
+					"character" : "aggressive",
+					"joiningPercentage" : 100
+				},
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -4139,9 +4573,12 @@
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
-						"hota.mapobjects:warehouses" : true
+						"hota.mapobjects:warehouses" : true,
+						"core:redwoodObservatory" : true,
+						"core:pillarOfFire" : true
 					},
 					"requiredObjects" : {
+						"redwoodObservatory" : 1,
 						"randomDwellingLvl" : {
 							"objectLvl1" : 1,
 							"objectLvl2" : 1,
@@ -4155,7 +4592,8 @@
 				},
 				"mines" : {
 					"sulfur" : 1,
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				}
 			},
 			"81" : {
@@ -4208,7 +4646,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"82" : {
@@ -4258,7 +4702,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"83" : {
@@ -4311,7 +4761,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"84" : {
@@ -4361,7 +4817,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"85" : {
@@ -4414,7 +4876,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"86" : {
@@ -4467,7 +4935,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"87" : {
@@ -4517,7 +4991,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"88" : {
@@ -4570,7 +5050,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"89" : {
@@ -4623,7 +5109,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"90" : {
@@ -4673,7 +5165,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"91" : {
@@ -4726,7 +5224,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"92" : {
@@ -4779,7 +5283,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"93" : {
@@ -4832,7 +5342,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"94" : {
@@ -4882,7 +5398,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"95" : {
@@ -4935,7 +5457,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"96" : {
@@ -4988,7 +5516,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"97" : {
@@ -5041,7 +5575,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"98" : {
@@ -5094,7 +5634,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"99" : {
@@ -5147,7 +5693,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"100" : {
@@ -5197,7 +5749,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"101" : {
@@ -5247,7 +5805,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"102" : {
@@ -5302,7 +5866,11 @@
 						}
 					],
 					"requiredObjects" : {
-						"stables" : 1
+						"stables" : 1,
+						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
 				}
 			},
@@ -5358,7 +5926,11 @@
 						}
 					],
 					"requiredObjects" : {
-						"stables" : 1
+						"stables" : 1,
+						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
 				}
 			},
@@ -5409,7 +5981,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"105" : {
@@ -5464,7 +6042,11 @@
 						}
 					],
 					"requiredObjects" : {
-						"stables" : 1
+						"stables" : 1,
+						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
 				}
 			},
@@ -5515,7 +6097,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"107" : {
@@ -5565,7 +6153,13 @@
 								"zoneLimit" : 8
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"108" : {
@@ -5620,7 +6214,11 @@
 						}
 					],
 					"requiredObjects" : {
-						"stables" : 1
+						"stables" : 1,
+						"hota.mapobjects:townGate" : 1
+					},
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
 					}
 				}
 			},
@@ -5660,7 +6258,8 @@
 					}
 				],
 				"mines" : {
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -5696,7 +6295,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"110" : {
@@ -5735,7 +6340,8 @@
 					}
 				],
 				"mines" : {
-					"sulfur" : 1
+					"sulfur" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -5771,7 +6377,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"111" : {
@@ -5811,7 +6423,8 @@
 					}
 				],
 				"mines" : {
-					"crystal" : 1
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -5847,7 +6460,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"112" : {
@@ -5887,7 +6506,8 @@
 					}
 				],
 				"mines" : {
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -5923,7 +6543,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"113" : {
@@ -5962,7 +6588,8 @@
 					}
 				],
 				"mines" : {
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -5998,7 +6625,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"114" : {
@@ -6037,7 +6670,8 @@
 					}
 				],
 				"mines" : {
-					"sulfur" : 1
+					"sulfur" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -6073,7 +6707,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"115" : {
@@ -6112,7 +6752,8 @@
 					}
 				],
 				"mines" : {
-					"crystal" : 1
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -6148,7 +6789,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"116" : {
@@ -6188,7 +6835,8 @@
 					}
 				],
 				"mines" : {
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -6224,7 +6872,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"117" : {
@@ -6263,7 +6917,8 @@
 					}
 				],
 				"mines" : {
-					"mercury" : 1
+					"mercury" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -6299,7 +6954,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"118" : {
@@ -6338,7 +6999,8 @@
 					}
 				],
 				"mines" : {
-					"sulfur" : 1
+					"sulfur" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -6374,7 +7036,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"119" : {
@@ -6414,7 +7082,8 @@
 					}
 				],
 				"mines" : {
-					"crystal" : 1
+					"crystal" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -6450,7 +7119,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			},
 			"120" : {
@@ -6489,7 +7164,8 @@
 					}
 				],
 				"mines" : {
-					"gems" : 1
+					"gems" : 1,
+					"gold" : 1
 				},
 				"terrainTypes" : [
 					"core:subterra"
@@ -6525,7 +7201,13 @@
 								"zoneLimit" : 3
 							}
 						}
-					]
+					],
+					"bannedObjects" : {
+						"hota.mapobjects:townGate" : true
+					},
+					"requiredObjects" : {
+						"hota.mapobjects:townGate" : 1
+					}
 				}
 			}
 		},

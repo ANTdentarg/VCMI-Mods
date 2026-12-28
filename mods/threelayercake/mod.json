@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.24.1",
+  "version": "1.25.0",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -217,6 +217,11 @@
     ],
     "1.24.1": [
       "Start areas (start and satellite zones): monsters are Aggressive instead of Hostile, so more of them offer to join, including a few without Diplomacy. Still gold only, whole stack at the normal price"
+    ],
+    "1.25.0": [
+      "Start areas: exactly 2 Redwood Observatories in the start zone and 1 in the satellite; random ones (and Pillars of Fire) no longer appear there",
+      "Gold mines: a second in every start zone, one in every satellite, one in every outer treasure zone on layers 1 and 3, and one in every layer-2 castle zone",
+      "Town Gates: exactly one in every zone outside the start areas, on all three layers; random duplicates can no longer appear"
     ]
   },
   "templates": [
