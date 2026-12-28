@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.24.0",
+    "version": "1.24.1",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -215,6 +215,9 @@
         "Start areas (start and satellite zones): new unguarded pickup tier, 500-1,300 at density 2, on top of the existing three tiers",
         "Start areas: creatures that offer to join now bring the whole stack for the normal gold price (was half the stack for the full price). Still Hostile and gold only; the rest of the map is unchanged",
         "Template descriptions now mention the banned movement magic, the hero limit and joining for gold"
+      ],
+      "1.24.1": [
+        "Start areas (start and satellite zones): monsters are Aggressive instead of Hostile, so more of them offer to join, including a few without Diplomacy. Still gold only, whole stack at the normal price"
       ]
     },
     "softDepends": [

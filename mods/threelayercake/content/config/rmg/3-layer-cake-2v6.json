@@ -49,7 +49,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"mines" : {
 					"wood" : 1,
@@ -113,7 +113,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"minesLikeZone" : 1,
 				"treasureLikeZone" : 1,
@@ -128,7 +128,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"castle"
@@ -195,7 +195,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"rampart"
@@ -213,7 +213,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"stronghold"
@@ -231,7 +231,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"dungeon"
@@ -249,7 +249,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"necropolis"
@@ -267,7 +267,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"conflux"
@@ -2085,7 +2085,7 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -2167,7 +2167,7 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3685,7 +3685,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3767,7 +3767,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3849,7 +3849,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3931,7 +3931,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -4013,7 +4013,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -4095,7 +4095,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
-				"monsterJoining" : { "joiningPercentage" : 100 },
+				"monsterJoining" : { "character" : "aggressive", "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
