@@ -1,7 +1,7 @@
 {
 	"3 Layer Cake - 2v6" : {
 		"name" : "3 Layer Cake - 2v6",
-		"description" : "A layered map where the human players start on the surface and the computers start in the deepest layer, with the middle layer as the shared battleground. Layers connect through native gates and portals, and two-way gates link distant areas within a layer. Every start has a castle and a small satellite town nearby, and neutral castles are spread across all layers behind increasingly tough guards, with the middle layer guarded hardest. Requires Horn of the Abyss map decorations. Leave the computer factions on Random.",
+		"description" : "A layered map where the human players start on the surface and the computers start in the deepest layer, with the middle layer as the shared battleground. Layers connect through native gates and portals, and two-way gates link distant areas within a layer. Every start has a castle and a small satellite town nearby, and neutral castles are spread across all layers behind increasingly tough guards, with the middle layer guarded hardest. Flight, Dimension Door and water-crossing magic are banned, each player's heroes on the map are limited, and creatures join only for gold. Requires Horn of the Abyss map decorations. Leave the computer factions on Random.",
 		"minSize" : "324x324x3",
 		"maxSize" : "324x324x3",
 		"players" : "8",
@@ -49,6 +49,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"mines" : {
 					"wood" : 1,
@@ -72,6 +73,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -107,6 +113,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"minesLikeZone" : 1,
 				"treasureLikeZone" : 1,
@@ -121,6 +128,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"castle"
@@ -147,6 +155,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -182,6 +195,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"rampart"
@@ -199,6 +213,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"stronghold"
@@ -216,6 +231,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"dungeon"
@@ -233,6 +249,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"necropolis"
@@ -250,6 +267,7 @@
 					"castles" : 1
 				},
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"matchTerrainToTown" : true,
 				"allowedTowns" : [
 					"conflux"
@@ -2067,6 +2085,7 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -2108,6 +2127,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -2143,6 +2167,7 @@
 				"forcedLevel" : "surface",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -2184,6 +2209,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -3655,6 +3685,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3696,6 +3727,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -3731,6 +3767,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3772,6 +3809,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -3807,6 +3849,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3848,6 +3891,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -3883,6 +3931,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -3924,6 +3973,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -3959,6 +4013,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -4000,6 +4055,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
@@ -4035,6 +4095,7 @@
 				"forcedLevel" : "automatic",
 				"size" : 12,
 				"monsters" : "strong",
+				"monsterJoining" : { "joiningPercentage" : 100 },
 				"neutralTowns" : {
 					"towns" : 1
 				},
@@ -4076,6 +4137,11 @@
 						"min" : 1000,
 						"max" : 3000,
 						"density" : 6
+					},
+					{
+						"min" : 500,
+						"max" : 1300,
+						"density" : 2
 					}
 				],
 				"customObjects" : {
