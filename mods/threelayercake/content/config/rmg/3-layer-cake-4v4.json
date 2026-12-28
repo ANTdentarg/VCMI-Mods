@@ -400,10 +400,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"11" : {
@@ -506,10 +503,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"13" : {
@@ -612,10 +606,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"15" : {
@@ -718,10 +709,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"17" : {
@@ -776,9 +764,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -892,9 +877,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -1008,9 +990,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -1124,9 +1103,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -1291,9 +1267,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -1405,9 +1378,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -1468,9 +1438,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -1582,9 +1549,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -1633,9 +1597,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -1689,9 +1650,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -1801,9 +1759,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -1969,9 +1924,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -2548,10 +2500,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"47" : {
@@ -2654,10 +2603,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"49" : {
@@ -2760,10 +2706,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"51" : {
@@ -2866,10 +2809,7 @@
 								"zoneLimit" : 4
 							}
 						}
-					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					}
+					]
 				}
 			},
 			"53" : {
@@ -2924,9 +2864,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -3040,9 +2977,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -3156,9 +3090,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -3272,9 +3203,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -3439,9 +3367,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -3553,9 +3478,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -3616,9 +3538,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -3730,9 +3649,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -3781,9 +3697,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -3837,9 +3750,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -3949,9 +3859,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -4117,9 +4024,6 @@
 							}
 						}
 					],
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
-					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
 					}
@@ -4649,9 +4553,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -4820,9 +4721,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -4938,9 +4836,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5053,9 +4948,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5112,9 +5004,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5227,9 +5116,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5401,9 +5287,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5519,9 +5402,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5637,9 +5517,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5696,9 +5573,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -5866,8 +5740,7 @@
 						}
 					],
 					"requiredObjects" : {
-						"stables" : 1,
-						"hota.mapobjects:townGate" : 1
+						"stables" : 1
 					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
@@ -5926,8 +5799,7 @@
 						}
 					],
 					"requiredObjects" : {
-						"stables" : 1,
-						"hota.mapobjects:townGate" : 1
+						"stables" : 1
 					},
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
@@ -5984,9 +5856,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -6100,9 +5969,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -6380,9 +6246,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -6463,9 +6326,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -6628,9 +6488,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -6792,9 +6649,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -7039,9 +6893,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},
@@ -7122,9 +6973,6 @@
 					],
 					"bannedObjects" : {
 						"hota.mapobjects:townGate" : true
-					},
-					"requiredObjects" : {
-						"hota.mapobjects:townGate" : 1
 					}
 				}
 			},

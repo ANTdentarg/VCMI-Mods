@@ -222,7 +222,7 @@
       "1.25.0": [
         "Start areas: exactly 2 Redwood Observatories in the start zone and 1 in the satellite; random ones (and Pillars of Fire) no longer appear there",
         "Gold mines: a second in every start zone, one in every satellite, one in every outer treasure zone on layers 1 and 3, and one in every layer-2 castle zone",
-        "Town Gates: exactly one in every zone outside the start areas, on all three layers; random duplicates can no longer appear"
+        "Town Gates: exactly one in about every other zone outside the start areas, on all three layers, so every zone has one or is next to one that does; random ones no longer appear outside the start areas"
       ]
     },
     "softDepends": [
