@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.25.0",
+  "version": "1.25.1",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -222,6 +222,10 @@
       "Start areas: exactly 2 Redwood Observatories in the start zone and 1 in the satellite; random ones (and Pillars of Fire) no longer appear there",
       "Gold mines: a second in every start zone, one in every satellite, one in every outer treasure zone on layers 1 and 3, and one in every layer-2 castle zone",
       "Town Gates: exactly one in about every other zone outside the start areas, on all three layers, so every zone has one or is next to one that does; random ones no longer appear outside the start areas"
+    ],
+    "1.25.1": [
+      "Town Gates: about two in every three zones outside the start areas now have exactly one (was about every other zone); every zone without one is next to one that has it",
+      "Layer 2 dragon junctions no longer require Stables, which can't be placed underground"
     ]
   },
   "templates": [
