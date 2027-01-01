@@ -3,7 +3,7 @@
     "name": "3 Layer Cake",
     "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
     "author": "Claude",
-    "version": "1.26.0",
+    "version": "1.26.1",
     "modType": "Templates",
     "depends": [
       "hota.mapDecorations"
@@ -232,6 +232,10 @@
         "Start areas (start and satellite zones): about a quarter fewer treasure piles (total density 26 to 20), so more open ground and fewer guards around the towns; top tier unchanged",
         "Ring-1 zones: about a quarter fewer piles (density 25 to 19; the larger computer ones 17 to 15), top tier unchanged",
         "Layers 1 and 3: inner neutral-castle zones density 20 to 18, outer zones 19 to 17; larger outer castle zones and all of layer 2 unchanged"
+      ],
+      "1.26.1": [
+        "Start areas (start and satellite zones): fewer guarded piles and more free ones. 2,400-4,800 tier density 10 to 7, 1,000-3,000 tier 4 to 2, unguarded 500-1,300 tier 2 to 4",
+        "Start areas: top tier (5,000-9,500) density 4 to 5, aiming for about 3.5-4 minor artifacts per start area; majors still can't appear"
       ]
     },
     "softDepends": [
