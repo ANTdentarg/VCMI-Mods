@@ -70,12 +70,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -197,12 +197,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -314,12 +314,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -367,12 +367,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -417,12 +417,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -470,12 +470,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -520,12 +520,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -573,12 +573,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -623,12 +623,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -676,12 +676,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -730,12 +730,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -784,12 +784,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -843,12 +843,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -897,12 +897,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -956,12 +956,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -1013,12 +1013,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -1072,12 +1072,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -1126,12 +1126,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -1239,12 +1239,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1350,12 +1350,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1461,12 +1461,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1575,12 +1575,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1631,12 +1631,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1687,12 +1687,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1743,12 +1743,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1796,12 +1796,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1852,12 +1852,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1908,12 +1908,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -1961,12 +1961,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2017,12 +2017,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2103,12 +2103,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -2192,12 +2192,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -2281,12 +2281,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -2370,12 +2370,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -2429,12 +2429,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2482,12 +2482,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2532,12 +2532,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2585,12 +2585,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2635,12 +2635,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2688,12 +2688,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2738,12 +2738,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2791,12 +2791,12 @@
 					{
 						"min" : 6000,
 						"max" : 9000,
-						"density" : 8
+						"density" : 6
 					},
 					{
 						"min" : 4000,
 						"max" : 6000,
-						"density" : 12
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -2845,12 +2845,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -2899,12 +2899,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -2958,12 +2958,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -3012,12 +3012,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -3071,12 +3071,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -3128,12 +3128,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -3187,12 +3187,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -3241,12 +3241,12 @@
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 3000,
 						"max" : 6000,
-						"density" : 7
+						"density" : 6
 					},
 					{
 						"min" : 500,
@@ -3354,12 +3354,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3465,12 +3465,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3576,12 +3576,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3690,12 +3690,12 @@
 					{
 						"min" : 15000,
 						"max" : 20000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 7500,
 						"max" : 10000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3746,12 +3746,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3802,12 +3802,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3858,12 +3858,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3911,12 +3911,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -3967,12 +3967,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -4023,12 +4023,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -4076,12 +4076,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -4132,12 +4132,12 @@
 					{
 						"min" : 18000,
 						"max" : 25000,
-						"density" : 6
+						"density" : 5
 					},
 					{
 						"min" : 10000,
 						"max" : 15000,
-						"density" : 9
+						"density" : 8
 					},
 					{
 						"min" : 500,
@@ -4218,12 +4218,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -4307,12 +4307,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -4396,12 +4396,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,
@@ -4485,12 +4485,12 @@
 					{
 						"min" : 2400,
 						"max" : 4800,
-						"density" : 14
+						"density" : 10
 					},
 					{
 						"min" : 1000,
 						"max" : 3000,
-						"density" : 6
+						"density" : 4
 					},
 					{
 						"min" : 500,

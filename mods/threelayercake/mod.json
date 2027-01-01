@@ -2,7 +2,7 @@
   "name": "3 Layer Cake",
   "description": "A layered random map template in four splits of human and computer players: 1v7, 2v6, 3v5 and 4v4. Humans start on the surface, computers start in the deepest layer, and the middle layer is the shared battleground. Requires Horn of the Abyss map decorations.",
   "author": "Claude",
-  "version": "1.25.1",
+  "version": "1.26.0",
   "modType": "Templates",
   "depends": [
     "hota.mapDecorations"
@@ -226,6 +226,11 @@
     "1.25.1": [
       "Town Gates: about two in every three zones outside the start areas now have exactly one (was about every other zone); every zone without one is next to one that has it",
       "Layer 2 dragon junctions no longer require Stables, which can't be placed underground"
+    ],
+    "1.26.0": [
+      "Start areas (start and satellite zones): about a quarter fewer treasure piles (total density 26 to 20), so more open ground and fewer guards around the towns; top tier unchanged",
+      "Ring-1 zones: about a quarter fewer piles (density 25 to 19; the larger computer ones 17 to 15), top tier unchanged",
+      "Layers 1 and 3: inner neutral-castle zones density 20 to 18, outer zones 19 to 17; larger outer castle zones and all of layer 2 unchanged"
     ]
   },
   "templates": [
